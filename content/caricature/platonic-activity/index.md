@@ -2,7 +2,7 @@
 draft: false
 title: "Platonic Activity"
 date: 2026-11-28
-summary: "Where Earth's plates crowd together, you get Frankenstein, the bicycle, the loudest sound in history and a shorter day."
+summary: "Crowded tectonic plates gave us Frankenstein, the bicycle and a shorter day."
 cover_credit: "Parker & Coward, public domain, via Wikimedia Commons"
 cover_credit_url: "https://commons.wikimedia.org/wiki/File:Krakatoa_eruption_lithograph.jpg"
 math: false

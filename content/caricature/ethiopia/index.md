@@ -15,7 +15,7 @@ tags:
 
 By 1914, almost every part of Africa was ruled by a European country. Britain, France, Germany, Belgium, Portugal, Spain and Italy had divided the continent between them in what is now called the Scramble for Africa. Only two countries were left standing on their own.
 
-One was Liberia, whose name comes from the Latin word for free, although that freedom was a complicated one. It was founded in 1822 as a settlement for freed Black Americans, and for more than a century those settlers and their descendants ruled over the people who already lived there, who did not even get citizenship until [1904](https://en.wikipedia.org/wiki/Liberia). The other was Ethiopia, which did not just avoid being colonised but beat a European army on the battlefield to stay free.
+One was Liberia, although its freedom was a complicated one. It was founded in 1822 as a settlement for freed Black Americans, and for more than a century those settlers and their descendants ruled over the people who already lived there, who did not even get citizenship until [1904](https://en.wikipedia.org/wiki/Liberia). The other was Ethiopia, which did not just avoid being colonised but beat a European army on the battlefield to stay free.
 
 {{< sidenote title="Abyssinia?" >}}Europeans called the country Abyssinia. Ethiopians had called it Ethiopia since the fourth century.{{< /sidenote >}}
 

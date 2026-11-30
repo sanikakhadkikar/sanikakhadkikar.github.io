@@ -2,7 +2,7 @@
 draft: false
 title: "Yellow Card"
 date: 2026-11-29
-summary: "I got a yellow fever jab for a trip to Africa. The disease behind it helped sell Louisiana and dig the Panama Canal."
+summary: "The disease behind my vaccine helped sell Louisiana and dig the Panama Canal."
 cover_credit: "James Gathany, CDC, public domain, via Wikimedia Commons"
 cover_credit_url: "https://commons.wikimedia.org/wiki/File:Aedes_aegypti_CDC9179.tif"
 math: false

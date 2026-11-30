@@ -4,6 +4,8 @@
 # source: small label above it (where you heard it)
 # paper:  optional, one of yellow, card, receipt, pink, kraft (cycles if left out)
 
+- text: "India's coastline got about 3,600 km longer in 2025. Nothing moved, it was just measured again with all the islands counted, going from 7,517 km to 11,099 km."
+  paper: card
 - text: "The Mission: Impossible theme goes dash dash dot dot, which is MI in Morse code. Nobody knows for sure if the composer meant it."
   paper: yellow
 - text: "Mexico City got the first printing press of the Americas in 1539."
@@ -12,27 +14,24 @@
   paper: card
 - text: 'The salt that keeps queso smooth, sodium citrate, is Na₃C₆H₅O₇, which reads as NaCHO. But nachos are named after Ignacio "Nacho" Anaya, who made the first plate in 1943, haha.'
   paper: receipt
-- text: 'Molybdenum is element 42. Its nickname is "moly".'
-  source: from Holy Moly!
+- text: "In 1997 one Pokémon episode sent about 685 viewers in Japan to hospital. Its flashing red and blue lights are why the episode was never aired again."
+  source: from The Realism of Geng Geng Gengar
   paper: yellow
-- text: "Liberia's name comes from the Latin word for free."
-  source: from Bent but Never Broken
-  paper: card
-- text: "For millions of years, bats were New Zealand's only native land mammals."
-  source: from Birds of a Different Feather
+- text: "A zip bomb called 42.zip is 42 kilobytes. Fully unzipped, it would be about 4.5 petabytes."
+  source: from Zip It
   paper: receipt
-- text: "The bridge at Manaus crosses the Rio Negro. The Amazon itself has no bridge."
-  source: from Not Shackled by a Bridge
+- text: "Drop Mount Everest into the Challenger Deep and its peak would still be about two kilometres underwater."
+  source: from Rock Bottom
   paper: pink
-- text: "Some sea cucumbers expel their guts when threatened, then grow them back."
-  source: from Sea Cucumbers
+- text: "Disney's film about lemmings jumping off cliffs was shot in landlocked Alberta, where the crew pushed them off. It won an Oscar."
+  source: from Jumping to Conclusions
   paper: kraft
-- text: "Egypt brought back daylight saving time in 2023 to cut energy use."
-  source: from Energy Saving Time
-  paper: yellow
-- text: "Three Polish mathematicians broke Enigma before Turing did."
-  source: from Before Turing
+- text: "The idea that the soul weighs 21 grams comes from one patient in a 1907 experiment with six."
+  source: from Get Home Safe
   paper: card
-- text: "Ethiopians have called their kingdom Ethiopia since the fourth century."
-  source: from Bent but Never Broken
+- text: "Ocarina means little goose in an Italian dialect from Bologna."
+  source: from The Little Goose of Time
+  paper: yellow
+- text: "Mining stripped about 80% of Nauru, leaving it unable to grow most of its own food."
+  source: from The Island That Was Mined Away
   paper: pink

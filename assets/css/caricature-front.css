@@ -234,3 +234,79 @@ a:hover .cn-go i, a:focus-visible .cn-go i { transform: translateX(5px); }
 .cn-site .cn-also-t { font: 800 9.5px var(--label) !important; letter-spacing: .12em; text-transform: uppercase; color: var(--t) !important; border: 1.5px solid var(--t); border-radius: 999px; padding: 2px 8px; cursor: pointer; background: rgba(255,255,255,.55); }
 .cn-site .cn-also-t:hover, .cn-site .cn-also-t:focus-visible { background: var(--t); color: #fff !important; outline: none; }
 .cn-site .cn-when i.cn-no { display: block; margin-top: 8px; font: 800 10.5px var(--label) !important; font-style: normal !important; letter-spacing: .1em; color: var(--muted); }
+
+/* ---------- phone layout: mix of swipe rows, compact list and a folded letter ---------- */
+.cn-tid-swipe, .cn-letter-more { display: none; }
+@media (max-width: 640px) {
+  /* the field list in the black bar scrolls sideways instead of wrapping */
+  .cn-site .cn-dl span.cn-dl-tag { flex-wrap: nowrap; overflow-x: auto; justify-content: flex-start; gap: 16px; scrollbar-width: none; white-space: nowrap; }
+  .cn-site .cn-dl span.cn-dl-tag::-webkit-scrollbar { display: none; }
+
+  /* letter folded to a few lines */
+  .cn-letter-body { max-height: 9.6em; overflow: hidden; position: relative; }
+  .cn-letter-body::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 3.2em; background: linear-gradient(transparent, #fffaf0); }
+  .cn-letter.is-open .cn-letter-body { max-height: none; }
+  .cn-letter.is-open .cn-letter-body::after { display: none; }
+  .cn-letter-more { display: inline-block; justify-self: start; margin-top: 6px; font: 800 11px var(--label) !important; letter-spacing: .12em; text-transform: uppercase; background: var(--ink); color: #fff; border: 0; border-radius: 999px; padding: 8px 14px; cursor: pointer; }
+
+  /* spotlight cards become a swipe row with the next card peeking in */
+  .cn-secs { display: flex; grid-template-columns: none; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px; padding: 26px 4px 22px; margin: 0 -4px; scrollbar-width: none; }
+  .cn-secs::-webkit-scrollbar { display: none; }
+  .cn-st { flex: 0 0 78%; scroll-snap-align: start; padding: 14px 14px 16px; gap: 12px; }
+  .cn-site .cn-st h2 { font-size: 1.25rem !important; min-height: 0; }
+  .cn-site .cn-st .cn-dek { -webkit-line-clamp: 2; min-height: 0; font-size: 14px !important; }
+
+  /* tidbits as a sideways board right after the spotlight */
+  .cn-tid-swipe { display: flex; gap: 22px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 24px 10px 26px; margin: 4px -18px 0; background: #2d6b4f; background-image: linear-gradient(rgba(255,255,255,.08) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.08) 1px, transparent 1px); background-size: 28px 28px; scrollbar-width: none; align-items: flex-start; }
+  .cn-tid-swipe::-webkit-scrollbar { display: none; }
+  .cn-tid-swipe .cn-tid-h { flex: 0 0 120px; align-self: center; font-size: 1.6rem !important; text-align: left; }
+  .cn-tid-swipe .cn-tb { flex: 0 0 170px; scroll-snap-align: center; font-size: 1.1rem !important; }
+  .cn-tid-swipe .cn-tb--receipt { font-size: 12px !important; }
+  .cn-tid-strip { display: none !important; }
+
+  /* archive becomes a compact list: date, title, small photo */
+  .cn-rows { gap: 10px; }
+  .cn-row { grid-template-columns: 44px minmax(0, 1fr) 76px; gap: 12px; padding: 12px; align-items: center; }
+  .cn-row .cn-th { grid-column: auto; width: 76px; justify-self: end; margin: 0; padding: 3px; transform: none; }
+  .cn-row .cn-th .cn-w3 { display: none; }
+  .cn-when { padding-right: 8px; }
+  .cn-when b { font-size: 1.6rem !important; }
+  .cn-when span { font-size: .8rem !important; }
+  .cn-site .cn-row h3 { font-size: 1.05rem !important; }
+  .cn-site .cn-row .cn-dek, .cn-row .cn-go, .cn-row .cn-also { display: none !important; }
+  .cn-site .cn-row .cn-kick { font-size: 9px !important; padding: 2px 8px; }
+}
+@media (max-width: 640px) {
+  .cn-tid-swipe { scroll-padding-left: 14px; }
+  .cn-tid-swipe .cn-tid-h, .cn-tid-swipe .cn-tb { scroll-snap-align: start; }
+}
+.cn-dots { display: none; }
+@media (max-width: 640px) {
+  .cn-dots { display: flex; justify-content: center; gap: 8px; margin: -8px 0 18px; }
+  .cn-dots i { width: 8px; height: 8px; border-radius: 50%; background: rgba(33,26,46,.25); transition: width .3s, background .3s; }
+  .cn-dots i.on { width: 22px; border-radius: 4px; background: var(--ink); }
+  .cn-filtering .cn-dots { display: none; }
+}
+@media (max-width: 640px) {
+  /* field bar: fade on the right edge plus a small arrow, so it reads as swipeable */
+  .cn-dl--more { position: relative; }
+  .cn-dl--more span.cn-dl-tag { -webkit-mask-image: linear-gradient(90deg, #000 78%, transparent); mask-image: linear-gradient(90deg, #000 78%, transparent); padding-right: 26px; }
+  .cn-dl--more::after { content: "›"; position: absolute; right: 12px; bottom: 7px; font: 800 18px/1 var(--label); color: #ffc93c; animation: cn-nudge 1.4s ease-in-out infinite; pointer-events: none; }
+  .cn-dl--end span.cn-dl-tag { -webkit-mask-image: none; mask-image: none; }
+  .cn-dl--end::after { display: none; }
+  @keyframes cn-nudge { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(4px); } }
+}
+@media (max-width: 640px) and (prefers-reduced-motion: reduce) { .cn-dl--more::after { animation: none; } }
+.cn-tid-wrap { display: contents; }
+@media (max-width: 640px) {
+  .cn-tid-wrap { display: block; position: relative; margin: 4px -18px 0; }
+  .cn-tid-wrap .cn-tid-swipe { margin: 0; -webkit-mask-image: linear-gradient(90deg, #000 82%, transparent); mask-image: linear-gradient(90deg, #000 82%, transparent); }
+  .cn-tid-wrap::after { content: "›"; position: absolute; right: 10px; top: 50%; margin-top: -16px; font: 800 30px/1 var(--label); color: #fff; text-shadow: 0 2px 4px rgba(0,0,0,.4); animation: cn-nudge 1.4s ease-in-out infinite; pointer-events: none; }
+  .cn-tid-wrap.cn-tid-end .cn-tid-swipe { -webkit-mask-image: none; mask-image: none; }
+  .cn-tid-wrap.cn-tid-end::after { display: none; }
+}
+@media (max-width: 640px) and (prefers-reduced-motion: reduce) { .cn-tid-wrap::after { animation: none; } }
+@media (max-width: 640px) {
+  .cn-tid-wrap { background: #2d6b4f; background-image: linear-gradient(rgba(255,255,255,.08) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.08) 1px, transparent 1px); background-size: 28px 28px; }
+  .cn-tid-wrap .cn-tid-swipe { background: none; }
+}

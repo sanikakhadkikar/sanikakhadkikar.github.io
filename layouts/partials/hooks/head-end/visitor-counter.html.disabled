@@ -24,6 +24,13 @@
       right: 10px;
       font-size: 12px;
       padding: 8px 12px;
+      /* on phones it would cover the text, so only show it at the end of the page */
+      opacity: 0;
+      pointer-events: none;
+    }
+    .visitor-counter.at-end {
+      opacity: 1;
+      pointer-events: auto;
     }
   }
 </style>
@@ -148,5 +155,13 @@
     }
     
     updateCounter();
+
+    const box = document.getElementById('visitor-counter');
+    function nearEnd() {
+      const left = document.documentElement.scrollHeight - (window.scrollY + window.innerHeight);
+      box.classList.toggle('at-end', left < 200);
+    }
+    window.addEventListener('scroll', nearEnd, { passive: true });
+    nearEnd();
   });
 </script>

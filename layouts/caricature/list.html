@@ -43,7 +43,8 @@
    <section class="cn-letter">
      <i class="cn-w cn-w3" style="--c2:#7b2cbf"></i>
      <h2><small>A note from the writer</small>Why this blog exists</h2>
-     <div>{{ . }}<span class="cn-sig">Sanika</span></div>
+     <div class="cn-letter-body">{{ . }}<span class="cn-sig">Sanika</span></div>
+     <button type="button" class="cn-letter-more" aria-expanded="false">Read the whole note</button>
    </section>
    {{ end }}
 
@@ -78,6 +79,10 @@
     {{ end }}
    {{ end }}
    {{ if $top }}</div>{{ end }}
+
+   {{ if $tidbits }}
+   <div class="cn-tid-wrap"><div class="cn-tid-swipe" aria-label="Tidbits">{{ partial "cn-tidbits" (dict "list" $tidbits "offset" 0 "papers" $papers "R" $R "C2" $C2) }}</div></div>
+   {{ end }}
 
    {{ $restCount := sub (len $posts) (len $top) }}
    {{ if gt $restCount 0 }}
@@ -180,6 +185,66 @@
     window.scrollTo({ top: 0, behavior: 'smooth' });
   });
   window.addEventListener('hashchange', apply); apply();
+  /* phones: the spotlight row slides on its own like a banner, with dots underneath */
+  var secs = site.querySelector('.cn-secs');
+  if (secs && window.matchMedia('(max-width: 640px)').matches) {
+    var cards = secs.querySelectorAll('.cn-st'), idx = 0, paused = false, timer;
+    var dots = document.createElement('div'); dots.className = 'cn-dots';
+    cards.forEach(function (_, i) { var d = document.createElement('i'); if (!i) d.className = 'on'; dots.appendChild(d); });
+    secs.after(dots);
+    function show(i) {
+      idx = (i + cards.length) % cards.length;
+      secs.scrollTo({ left: cards[idx].offsetLeft - secs.offsetLeft - 4, behavior: 'smooth' });
+    }
+    secs.addEventListener('scroll', function () {
+      var best = 0, bd = 1e9;
+      cards.forEach(function (c, i) { var dd = Math.abs(c.offsetLeft - secs.offsetLeft - secs.scrollLeft); if (dd < bd) { bd = dd; best = i; } });
+      idx = best; dots.querySelectorAll('i').forEach(function (d, i) { d.className = i === best ? 'on' : ''; });
+    }, { passive: true });
+    ['touchstart', 'pointerdown'].forEach(function (ev) { secs.addEventListener(ev, function () { paused = true; clearTimeout(timer); timer = setTimeout(function () { paused = false; }, 8000); }, { passive: true }); });
+    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      setInterval(function () { if (!paused && !document.hidden && !site.classList.contains('cn-filtering')) show(idx + 1); }, 2100);
+    }
+  }
+  /* phones: nudge the field bar once so people see it scrolls */
+  var bar2 = site.querySelector('.cn-dl-tag');
+  if (bar2 && window.matchMedia('(max-width: 640px)').matches && bar2.scrollWidth > bar2.clientWidth + 4) {
+    site.querySelector('.cn-dl').classList.add('cn-dl--more');
+    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      setTimeout(function () { bar2.scrollTo({ left: 90, behavior: 'smooth' }); }, 900);
+      setTimeout(function () { bar2.scrollTo({ left: 0, behavior: 'smooth' }); }, 1900);
+    }
+    bar2.addEventListener('scroll', function () {
+      site.querySelector('.cn-dl').classList.toggle('cn-dl--end', bar2.scrollLeft + bar2.clientWidth >= bar2.scrollWidth - 4);
+    }, { passive: true });
+  }
+  /* phones: the tidbit board also slides on its own, a little slower so the notes can be read */
+  var tb = site.querySelector('.cn-tid-swipe');
+  if (tb && window.matchMedia('(max-width: 640px)').matches) {
+    var notes = tb.querySelectorAll('.cn-tb'), ti = -1, tpaused = false, tt;
+    function tshow(i) {
+      ti = (i + notes.length) % notes.length;
+      tb.scrollTo({ left: notes[ti].offsetLeft - tb.offsetLeft - 14, behavior: 'smooth' });
+    }
+    ['touchstart', 'pointerdown'].forEach(function (ev) { tb.addEventListener(ev, function () { tpaused = true; clearTimeout(tt); tt = setTimeout(function () { tpaused = false; }, 8000); }, { passive: true }); });
+    tb.addEventListener('scroll', function () {
+      var best = -1, bd = 40;
+      notes.forEach(function (n, i) { var dd = Math.abs(n.offsetLeft - tb.offsetLeft - 14 - tb.scrollLeft); if (dd < bd) { bd = dd; best = i; } });
+      if (best >= 0) ti = best;
+      tb.parentNode.classList.toggle('cn-tid-end', tb.scrollLeft + tb.clientWidth >= tb.scrollWidth - 4);
+    }, { passive: true });
+    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      setInterval(function () {
+        var r = tb.getBoundingClientRect();
+        if (!tpaused && !document.hidden && r.bottom > 0 && r.top < window.innerHeight) tshow(ti + 1);
+      }, 3500);
+    }
+  }
+  var more = site.querySelector('.cn-letter-more');
+  if (more) more.addEventListener('click', function () {
+    var l = site.querySelector('.cn-letter'), open = l.classList.toggle('is-open');
+    more.setAttribute('aria-expanded', open); more.textContent = open ? 'Show less' : 'Read the whole note';
+  });
 })();
 </script>
 
