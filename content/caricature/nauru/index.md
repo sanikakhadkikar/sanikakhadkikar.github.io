@@ -1,6 +1,7 @@
 ---
 draft: false
 title: "The Island That Was Mined Away"
+title_parts: ["The Island That Was", "Mined", "Away"]
 date: 2026-11-12
 summary: "Phosphate mining stripped away much of Nauru's farmland. The island now imports nearly all its food."
 cover_credit: "Hadi Zaher from Melbourne, Australia, CC BY 2.0, via Wikimedia Commons"
@@ -43,3 +44,6 @@ The best example is turkey tails, the fatty back end of a turkey that Americans 
 ## What's available to eat
 
 Personal choices still exist in Nauru, the same as anywhere. But choices are made from what is available, and Nauru's options were shaped long before anyone living there today was born. A century of mining that fed other countries' farms took away the island's own ability to grow food. The money that was supposed to replace it was lost. What was left was an island that has to import almost everything it eats, at the end of a very long shipping route. Calling Nauru the fattest country in the world makes it sound like a punchline, when it is really the bill for a century of mining.
+
+
+{{< bigquote >}}Calling Nauru the fattest country in the world makes it sound like a punchline, when it is really the bill for a century of mining.{{< /bigquote >}}

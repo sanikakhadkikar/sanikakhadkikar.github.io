@@ -3,6 +3,7 @@ aliases:
   - /not-cringe/neuroplasticity/
 draft: false
 title: "Fire Together, Wire Together"
+title_parts: ["Fire Together,", "Wire", "Together"]
 date: 2026-10-31
 summary: "I wanted to get better at showing what I feel. I started by reading how adults learn to regulate emotions."
 cover_credit: "Jeff W. Lichtman and Joshua R. Sanes, CC BY 3.0, via Wikimedia Commons"

@@ -1,6 +1,7 @@
 ---
 draft: false
 title: "The Weirdly Interesting Life of Sea Cucumbers"
+title_parts: ["The Weirdly Interesting Life of", "Sea Cucumbers"]
 date: 2026-11-03
 summary: "Some sea cucumbers swim. Others can expel their guts and grow them back."
 cover_credit: "Гурьева Светлана (zooclub.ru), CC BY-SA 4.0, via Wikimedia Commons"
@@ -9,6 +10,7 @@ genre: field-notes
 math: false
 tags:
   - biology
+  - geography
 ---
 
 The prediction markets turned out to be right, by the way. Kalshi's favourite [won 479 of 487 races](https://reason.com/2026/11/06/prediction-markets-called-the-midterms-lawmakers-still-call-them-gambling), and after a week of politics, gambling and data science I needed to switch sciences entirely. So today's randomest of random things I learnt about is the weirdly interesting life of sea cucumbers.
@@ -38,6 +40,8 @@ Then there is *Pelagothuria natatrix*, shaped like an umbrella, which drifts thr
 Most sea cucumbers are the clean-up crew of the ocean. They swallow sand and sediment, digest the dead and decaying matter and bacteria mixed into it, and poop out cleaner sand. Imagine the floor of your room covered in chip crumbs, and your whole job is to hoover them up while chilling. A giant ocean Roomba.
 
 So whose sand are they cleaning? Not the quartz sand on many beaches, which mostly comes from rocks and mountains worn down over millions of years and carried to the coast by rivers. But on coral reefs, the soft white sand is largely made by animals. Parrotfish scrape coral with their beaks and grind it down, and up to [70% of the sand on white beaches in Hawaiʻi and the Caribbean](https://manoa.hawaii.edu/exploringourfluidearth/physical/coastal-interactions/beaches-and-sand/weird-science-parrotfish-and-sand) may have passed through a parrotfish. Then the sea cucumbers take over. On a reef at Lizard Island in the Great Barrier Reef, just two species were estimated to swallow more than 46 tonnes of sediment per hectare each year, enough to [rework the top 5 mm of the entire reef's sand every single year](https://www.sciencedirect.com/science/article/abs/pii/S0141113626006033). In other words, parrotfish make the sand and sea cucumbers clean it.
+
+{{< bigquote >}}In other words, parrotfish make the sand and sea cucumbers clean it.{{< /bigquote >}}
 
 On a single reef, researchers used drones to count sea cucumbers and estimated that they process [over 64,000 tonnes of sediment every year](https://link.springer.com/article/10.1007/s00338-021-02057-2), with one common species getting through about 14 kg each. Churning the sand like this aerates it and releases nutrients back into the water, where the rest of the reef can use them, and a 2024 study even found that [removing sea cucumbers from reefs increased coral disease](https://www.nature.com/articles/s41467-024-45730-0).
 

@@ -1,6 +1,7 @@
 ---
 draft: false
 title: "Get Home Safe"
+title_parts: ["Get", "Home", "Safe"]
 date: 2026-11-13
 summary: "It is Friday the 13th. A physics student asks whether ghosts are real."
 cover_credit: "Evan Delshaw, CC BY 2.0, via Wikimedia Commons"
@@ -9,7 +10,8 @@ genre: rabbit-hole
 math: false
 tags:
   - physics
-  - biology
+  - popular culture
+  - essays
 ---
 
 In 2016, I lost someone very close to me. I was young, and I don't think I really processed it. Then, in 2021, COVID took my grandmother, and that was when I properly fell apart. By then I was studying physics, and I found myself wanting to know two things. Could physics prove or disprove the existence of ghosts, and what do people even mean by a ghost? I kept seeing my grandma in things, or feeling like she was the one doing them. She had never once appeared in my dreams, until the night before she passed away, when she came and told me to get home safe.
@@ -41,6 +43,8 @@ In 1921, an eye doctor named William Wilmer published the story of a family he c
 That still left me wondering about my grandmother. In 1971, a Welsh doctor named Dewi Rees interviewed 293 widowed people in his practice and found that [nearly half](https://pmc.ncbi.nlm.nih.gov/articles/PMC1799198/) had seen, heard or felt their dead husband or wife. The most common form was a sense that the person was still there. Most of them had never told anyone, not even their doctor, and Rees concluded that these experiences were a normal and often helpful part of grieving.
 
 The most moving version of this I found comes from Japan. After the earthquake and tsunami of March 2011 killed thousands of people in the north-east of the country, a sociology student named Yuka Kudo made weekly trips to Ishinomaki, one of the worst-hit cities, to [interview taxi drivers](https://www.thedrive.com/news/2053/after-japans-tsunami-taxi-drivers-carry-ghosts-trying-to-get-home). Seven of them told her about passengers who vanished. One driver picked up a woman near the station who asked to go to a neighbourhood the tsunami had flattened. When he told her there was almost nothing left there, she asked, "Have I died?" When he looked back, the seat was empty. Some of the drivers had started their meters, and showed Kudo the records of fares that were never paid. What struck Kudo most was that none of the drivers were afraid. They spoke about these passengers with reverence, and she wondered whether the taxis had become a private room for a grieving city.
+
+{{< bigquote >}}They spoke about these passengers with reverence, and she wondered whether the taxis had become a private room for a grieving city.{{< /bigquote >}}
 
 A [2021 study](https://pmc.ncbi.nlm.nih.gov/articles/PMC8388006/) of nearly 1,000 people found the same thing, with one detail that stopped me. The most common way people experienced someone who had died was during sleep, in a dream. Nearly three quarters said the experience brought them comfort and emotional healing. The researchers argued that doctors who brush these experiences off as a symptom can do real harm, because for most people they are a way of staying connected to someone they loved.
 

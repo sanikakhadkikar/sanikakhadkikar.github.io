@@ -1,0 +1,30 @@
+<svg class="nc-map" viewBox="0 0 1000 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Timeline: writing in Uruk around 3200 BCE, Indus script around 2600 BCE, the alphabet in the Sinai mines around 1850 BCE, the Rigveda composed around 1500 to 1000 BCE, the Phoenician alphabet spreading around 1000 BCE, the Greeks adding vowels around 800 BCE, Brahmi and Tamil-Brahmi by about 250 BCE, the oldest surviving Rigveda manuscript around 1040 CE, and Gardiner reading the first alphabetic word in 1916.">
+<rect width="1000" height="250" fill="#ffffff"/>
+<line x1="30" y1="125" x2="975" y2="125" stroke="#211a2e" stroke-width="2.5"/>
+<path d="M975 119 L987 125 L975 131 Z" fill="#211a2e"/>
+<line x1="626" y1="117" x2="626" y2="133" stroke="#211a2e" stroke-width="2"/>
+<text x="626" y="150" text-anchor="middle" font-family="Libre Franklin, Arial, sans-serif" font-size="11" font-weight="700" fill="#8a7e8e">0</text>
+<rect x="368" y="119" width="81" height="12" rx="6" fill="#d6336c" opacity=".85"/>
+<g stroke="#b8aeb8" stroke-width="1.2">
+  <line x1="74" y1="125" x2="74" y2="88"/><line x1="304" y1="125" x2="304" y2="88"/><line x1="577" y1="125" x2="577" y2="88"/><line x1="946" y1="125" x2="946" y2="88"/>
+  <line x1="449" y1="125" x2="449" y2="48"/>
+  <line x1="176" y1="125" x2="176" y2="160"/><line x1="408" y1="131" x2="408" y2="160"/><line x1="796" y1="125" x2="796" y2="160"/>
+  <line x1="483" y1="125" x2="483" y2="200"/>
+</g>
+<g fill="#211a2e">
+  <circle cx="74" cy="125" r="6" fill="#a8552a"/><circle cx="176" cy="125" r="6" fill="#0f8b7e"/><circle cx="304" cy="125" r="6" fill="#e4572e"/>
+  <circle cx="449" cy="125" r="6" fill="#1c7ed6"/><circle cx="483" cy="125" r="6" fill="#1c7ed6"/><circle cx="577" cy="125" r="6" fill="#0f8b7e"/>
+  <circle cx="796" cy="125" r="6" fill="#d6336c"/><circle cx="946" cy="125" r="6" fill="#e4572e"/>
+</g>
+<g font-family="Libre Franklin, Arial, sans-serif" fill="#211a2e">
+  <text x="66" y="66" font-size="13" font-weight="800">3200 BCE</text><text x="66" y="82" font-size="12.5">writing in Uruk</text>
+  <text x="304" y="66" text-anchor="middle" font-size="13" font-weight="800">c. 1850 BCE</text><text x="304" y="82" text-anchor="middle" font-size="12.5">alphabet in the Sinai mines</text>
+  <text x="577" y="66" text-anchor="middle" font-size="13" font-weight="800">c. 250 BCE</text><text x="577" y="82" text-anchor="middle" font-size="12.5">Brahmi, Tamil-Brahmi</text>
+  <text x="958" y="66" text-anchor="end" font-size="13" font-weight="800">1916 CE</text><text x="958" y="82" text-anchor="end" font-size="12.5">Gardiner reads "Baalat"</text>
+  <text x="449" y="26" text-anchor="middle" font-size="13" font-weight="800">c. 1000 BCE</text><text x="449" y="42" text-anchor="middle" font-size="12.5">Phoenician alphabet spreads</text>
+  <text x="176" y="178" text-anchor="middle" font-size="13" font-weight="800">c. 2600 BCE</text><text x="176" y="194" text-anchor="middle" font-size="12.5">Indus script</text>
+  <text x="408" y="178" text-anchor="middle" font-size="13" font-weight="800">1500–1000 BCE</text><text x="408" y="194" text-anchor="middle" font-size="12.5">Rigveda composed, spoken</text>
+  <text x="796" y="178" text-anchor="middle" font-size="13" font-weight="800">c. 1040 CE</text><text x="796" y="194" text-anchor="middle" font-size="12.5">oldest Rigveda manuscript</text>
+  <text x="483" y="218" text-anchor="middle" font-size="13" font-weight="800">c. 800 BCE</text><text x="483" y="234" text-anchor="middle" font-size="12.5">Greeks add vowels</text>
+</g>
+</svg>

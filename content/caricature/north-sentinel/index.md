@@ -1,6 +1,7 @@
 ---
 draft: false
 title: "Do Not Disturb"
+title_parts: ["Do", "Not", "Disturb"]
 date: 2026-11-22
 summary: "The most secluded island on Earth is 50 km from an Indian city."
 cover_credit: "PJeganathan, CC BY-SA 4.0, via Wikimedia Commons"
@@ -9,7 +10,7 @@ genre: rabbit-hole
 math: false
 tags:
   - geography
-  - history
+  - politics
 ---
 
 I watched [*Last Days*](https://en.wikipedia.org/wiki/Last_Days_(2025_film)) this week, Justin Lin's film about John Allen Chau, the 26-year-old American missionary who paid fishermen to take him to North Sentinel Island in November 2018. He paddled to the shore in a kayak with a football, some fish and a Bible, and the islanders [killed him with arrows](https://www.npr.org/2018/11/21/669909594/american-reportedly-killed-in-flurry-of-arrows-as-tribe-defends-its-island-off-i). I walked out of the cinema with a much simpler question than the film was asking. How is there still an island in 2026 that nobody has ever properly contacted? And why has not a single person, as far as anyone knows, ever left it?
@@ -35,6 +36,8 @@ The Sentinelese did not always meet outsiders with arrows, and their history exp
 That was not unusual for the Andamans. The Great Andamanese, the people of the main islands, went from an estimated 5,000 in 1858 to [460 by 1931](https://en.wikipedia.org/wiki/Great_Andamanese), mostly from pneumonia, syphilis, measles and influenza brought by settlers. The 2011 census counted 44 of them. People who have lived in isolation for thousands of years have no immunity to diseases the rest of us shrug off, and even a common cold can be deadly.
 
 After independence, Indian anthropologists tried a gentler approach, leaving coconuts, bananas and pots on the beach for decades. On 4 January 1991, it finally worked. A team led by T. N. Pandit, with the anthropologist [Madhumala Chattopadhyay](https://www.nationalgeographic.com/culture/article/first-woman-chattopadhyay-contact-sentinelese-andaman), watched the Sentinelese wade out into the water, unarmed, and take coconuts from their hands. It is still the only friendly meeting on record. Pandit himself has always said the Sentinelese are [not hostile by nature](https://theprint.in/feature/sentinelese-are-peace-loving-leave-them-alone-says-anthropologist-who-has-met-them/154548). They are people who have decided, quite reasonably, to be left alone.
+
+{{< bigquote >}}They are people who have decided, quite reasonably, to be left alone.{{< /bigquote >}}
 
 India stopped the gift visits soon after, and the encounters since have been short and tense. After the 2004 tsunami, which lifted the whole island by up to two metres, a Coast Guard helicopter flew over to check on them, and a man walked out onto the beach and [aimed an arrow at it](https://www.nbcnews.com/id/6786476/ns/world_news-tsunami_a_year_later/t/stone-age-cultures-survive-tsunami-waves/). In 2006, two fishermen poaching near the reef drifted ashore and were killed. Then came Chau in 2018. And in 2025, an American YouTuber landed on the beach, left a can of Diet Coke and a coconut, blew a whistle, filmed himself, and was [arrested two days later](https://www.cbsnews.com/news/us-tourist-remote-tribe-forbidden-north-sentinel-island-india).
 

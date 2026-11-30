@@ -3,6 +3,7 @@ aliases:
   - /not-cringe/kazakhstan/
 draft: false
 title: "The Underdog of Central Asia"
+title_parts: ["The", "Underdog", "of Central Asia"]
 date: 2026-10-30
 summary: "I guessed Uzbekistan would lead Central Asia in GDP per person. Here's what I missed about Kazakhstan."
 cover_credit: "Matti Blume, CC BY-SA 4.0, via Wikimedia Commons"
@@ -75,3 +76,6 @@ Next time Worldle asks me about Central Asia, I'm going straight for Kazakhstan.
 ---
 
 *Update, November 5, 2026.* Today's Worldle country was Venezuela, and the SAME thing happened. Guyana, its tiny neighbour, has a GDP per capita of about [\$26,100](https://www.imf.org/external/datamapper/NGDPDPC@WEO/GUY/BRA/VEN), roughly 2.5 times Brazil's (about $10,700) and more than seven times Venezuela's (about $3,600). Guess why. Oil, oil, oil. ExxonMobil found huge offshore oil fields off Guyana in 2015, production started at the end of 2019, and the country's GDP per person has more than quadrupled since then. Venezuela still has the largest proven oil reserves in the world, which says a lot about the other half of the Kazakhstan story. Having oil is not enough, you also have to let people get it out of the ground and not waste the money.
+
+
+{{< bigquote >}}Having oil is not enough, you also have to let people get it out of the ground and not waste the money.{{< /bigquote >}}

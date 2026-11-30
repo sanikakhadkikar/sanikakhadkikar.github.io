@@ -3,6 +3,7 @@ aliases:
   - /not-cringe/gray-paint/
 draft: false
 title: "Fifty Shades of Data Center Gray"
+title_parts: ["Fifty Shades of Data Center", "Gray"]
 date: 2026-11-01
 summary: "Why data centers need so much gray paint, and who sells it."
 cover_credit: "United Soybean Board, CC BY 2.0, via Wikimedia Commons"
@@ -11,10 +12,11 @@ genre: follow-the-money
 math: false
 tags:
   - economics
-  - data
 ---
 
 PPG and Sherwin-Williams are selling paint to data center builders. The buildings need coatings from floor to ceiling, and the color is usually gray.
+
+{{< bigquote >}}The buildings need coatings from floor to ceiling, and the color is usually gray.{{< /bigquote >}}
 
 ## Why does a data center need paint?
 

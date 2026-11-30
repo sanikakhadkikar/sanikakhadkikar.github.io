@@ -1,6 +1,7 @@
 ---
 draft: false
 title: "Holy Moly!"
+title_parts: ["Holy", "Moly!"]
 date: 2026-11-25
 summary: "A handful of reactors supply the isotope that hospitals use to make technetium for scans."
 genre: explainer
@@ -23,6 +24,8 @@ For scans, doctors use the decay product of molybdenum-99, [technetium-99m](http
 Technetium-99m is almost perfect for imaging. It gives off gamma rays at an energy a special camera can easily pick up, with very little other radiation, so the patient gets only a small dose, and it is out of the body within about a day. Doctors attach it to different molecules depending on what they want to look at, inject it and watch where it travels, which tells them whether blood is reaching the heart muscle, whether a cancer has spread to the bones, or how well the kidneys and thyroid are working.
 
 The OECD's Nuclear Energy Agency counts [more than 40 million medical procedures](https://oecd-nea.org/upload/docs/application/pdf/2025-10/7743_medical_radioisotopes_supply_rev.pdf) a year that rely on molybdenum-99. If you have ever had a bone scan or a heart scan, there is a good chance technetium was involved and nobody mentioned it.
+
+{{< bigquote >}}If you have ever had a bone scan or a heart scan, there is a good chance technetium was involved and nobody mentioned it.{{< /bigquote >}}
 
 ## Milking the moly cow
 

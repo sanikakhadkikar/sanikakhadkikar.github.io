@@ -1,6 +1,7 @@
 ---
 draft: false
 title: "The Little Goose of Time"
+title_parts: ["The Little", "Goose", "of Time"]
 date: 2026-11-05
 summary: "The Ocarina of Time remake, the three Zelda timelines, and how the ocarina got its name."
 cover_credit: "0x010C, CC BY-SA 4.0, via Wikimedia Commons"
@@ -29,6 +30,8 @@ My favourite part is where it came from. The team was stuck on how Link could fi
 The story is the other thing that made it stick. You play as Link, a boy trying to stop Ganondorf, the series' main villain, from taking over the kingdom of Hyrule. Princess Zelda gives Link a magic instrument, the Ocarina of Time, and playing it opens the door to a sword called the Master Sword. When Link pulls the sword out, he is too young to wield it, so he falls asleep and wakes up seven years later as an adult, in a world Ganondorf now rules. From then on, the sword and the ocarina let him travel back and forth between being a child and an adult. At the very end, Zelda uses the ocarina to send him back to his childhood.
 
 That ending caused a 13-year argument. Every Zelda game is set in some version of Hyrule, and fans could never agree on how they fit together. If Link went back in time, what happened to the future he left behind? Nintendo finally answered in 2011, in a book called *Hyrule Historia*. Ocarina of Time [splits the series into three timelines](https://zeldawiki.wiki/wiki/Zelda_Timeline), one where Link returns to his childhood, one where the adult world he left carries on without him, and a third where Link loses to Ganondorf. Every Zelda game since sits on one of those three branches. So a single ending on a 1998 cartridge decides where the rest of the series happens.
+
+{{< bigquote >}}If Link went back in time, what happened to the future he left behind?{{< /bigquote >}}
 
 ## Why remake this one?
 

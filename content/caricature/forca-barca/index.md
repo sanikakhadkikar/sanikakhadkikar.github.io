@@ -1,6 +1,7 @@
 ---
 draft: false
 title: "Força Barça"
+title_parts: ["Força", "Barça"]
 date: 2026-11-08
 summary: "I stopped watching football in 2015. A physicist's catch-up on ten years of FC Barcelona, told through triangles, shadows and space."
 cover_credit: "Luis Miguel Bugallo Sánchez (Lmbuga), CC BY-SA 3.0, via Wikimedia Commons"
@@ -9,7 +10,7 @@ genre: feature
 math: false
 tags:
   - popular culture
-  - economics
+  - physics
 ---
 
 From Spain winning the FIFA World Cup in 2010 to Barcelona winning the treble in 2015, I was an obsessed kid. Andrés Iniesta was my favourite player, and I loved watching how Lionel Messi, Sergio Busquets, Xavi and the rest of that team played together like they could read each other's minds. People who knew me back then mostly remember me in a Messi or Iniesta jersey, staying up late at night to watch matches. But as it always happens, life got rough. After my 10th standard board exams in India, the stress of studying became so overpowering that I let go of the things I loved, and football was one of them.
@@ -27,6 +28,8 @@ The three red players at the top are the reason that team is still talked about.
 The whole Barça philosophy, inherited from Johan Cruyff, is built on triangles. When the player on the ball has two teammates standing at an angle to them, a single defender can only block one of the two passes, so one is always open. If those two teammates stood in a straight line instead, one defender could block both. Every player belongs to several triangles at once, so the ball moves faster than the defence can shift.
 
 The way I think about it is optics. The player with the ball is a light source, every possible pass is a ray, and every defender is an opaque object that casts a shadow. Coaches call this the defender's "cover shadow". A teammate standing in that shadow cannot be reached, so the whole game is about stepping out of the shadow and back into the light.
+
+{{< bigquote >}}The player with the ball is a light source, every possible pass is a ray, and every defender is an opaque object that casts a shadow.{{< /bigquote >}}
 
 {{< inline-svg src="cover-shadow.svg" caption="The shaded area shows where the defender blocks a direct pass." >}}
 

@@ -1,6 +1,7 @@
 ---
 draft: false
 title: "Betting on Everything"
+title_parts: ["Betting on", "Everything"]
 date: 2026-11-02
 summary: "Prediction markets say they are not gambling. So how is \"Will Jesus return before GTA VI\" a financial derivative?"
 cover_credit: "chensiyuan, CC BY-SA 4.0, via Wikimedia Commons"
@@ -9,8 +10,8 @@ genre: follow-the-money
 math: false
 tags:
   - politics
-  - economics
   - data
+  - economics
 ---
 
 With the midterm election results coming in tomorrow, I got into predictive modelling. People like Nate Silver put a percentage on each candidate's chance of winning, built from polls, surveys, historical data and past win rates. I am just a gravitational wave data analyst, but I do work with time series and forecasting every day, so it made me wonder whether I, or really anyone who knows some probability, could do the same.
@@ -44,6 +45,8 @@ Betting can be fun, and I think adults should be allowed to do it. My problem is
 That becomes dangerous once people start treating the odds as truth. A powerful person could bet on an outcome to see how others respond, or to make it look more likely than it is, and the market would report it as consensus. It does not help that the news is now part of the loop. CNN has had a [data partnership with Kalshi](https://www.axios.com/2025/12/02/cnn-kalshi-prediction-market-data) since December 2025, and ahead of the midterms CBS, CNBC and Dow Jones all [signed deals](https://www.thewrap.com/media-platforms/journalism/polymarket-kalshi-cnn-cnbc-dow-jones/) with Kalshi or Polymarket.
 
 When the US and Israel struck Iran this year, Reuters found hundreds of millions of dollars riding on [contracts about the timing of the attacks and on Ayatollah Khamenei's removal](https://www.cbc.ca/news/business/prediction-market-bets-iran-strikes-insider-trading-allegations-9.7112463), and Polymarket paid out to the people who bet he would be gone. Critics started calling these [death markets](https://edition.cnn.com/2026/03/07/politics/iran-war-prediction-markets-polymarket-kalshi), and Polymarket only pulled a bet on whether a nuclear weapon would be detonated [after a huge backlash](https://www.theblock.co/post/392161/polymarket-removes-nuclear-detonation-market). When a war becomes something you can win or lose money on, people's attention shifts from the people dying to their own profit and loss. It reminds me of the crowds at the Colosseum, paying to watch fatal fights.
+
+{{< bigquote >}}When a war becomes something you can win or lose money on, people's attention shifts from the people dying to their own profit and loss.{{< /bigquote >}}
 
 ## So am I betting?
 

@@ -1,0 +1,5 @@
+{{/* A big pull quote that repeats a key line from the article. Usage: {{< bigquote by="small label" >}}the line{{< /bigquote >}} */}}
+<figure class="nc-bigquote">
+  <blockquote>{{ .Inner | markdownify }}</blockquote>
+  {{ with .Get "by" }}<figcaption>{{ . | markdownify }}</figcaption>{{ end }}
+</figure>

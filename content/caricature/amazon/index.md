@@ -1,6 +1,7 @@
 ---
 draft: false
 title: "Not Shackled by a Bridge"
+title_parts: ["Not Shackled by a", "Bridge"]
 date: 2026-11-18
 summary: "The Amazon is one of the biggest rivers on Earth, and nobody has ever built a bridge across it."
 cover_credit: "Neil Palmer/CIAT, CC BY-SA 2.0, via Wikimedia Commons"
@@ -9,7 +10,6 @@ genre: rabbit-hole
 math: false
 tags:
   - geography
-  - technology
 ---
 
 The Amazon is one of the longest rivers in the world. Depending on how you measure it, it runs somewhere between [6,400 and 7,000 kilometres](https://en.wikipedia.org/wiki/Amazon_River), from the Andes mountains in Peru all the way east to the Atlantic coast of Brazil. It carries more water than the next seven largest rivers in the world put together, about a fifth of all the fresh water that flows into the oceans. And yet, along that entire length, there is not a single bridge that crosses it.
@@ -21,6 +21,8 @@ My first thought was that it must simply be too wide. For most of its length, th
 Walter Kaufmann, a structural engineer at ETH Zurich, points to [two problems](https://www.livescience.com/why-no-bridges-over-amazon-river). Few places along the river need a bridge. For most of its length, the Amazon runs through dense rainforest with very few people and very few roads. A bridge is only useful if there is a road on both ends, and along most of the Amazon there simply is not. Where people do need to cross, they use boats and ferries, which have been moving people and goods up and down the river for centuries.
 
 Flooding makes bridge foundations difficult to build. Every year, the river rises by more than [9 metres](https://en.wikipedia.org/wiki/Amazon_River) in the rainy season and spills into the forest around it. In the wet season, the flooded area grows from about 110,000 square kilometres to about 350,000, roughly the size of Germany. The banks are soft, muddy and constantly being reshaped by the water. A bridge needs solid ground to stand on, and the Amazon keeps moving the ground.
+
+{{< bigquote >}}A bridge needs solid ground to stand on, and the Amazon keeps moving the ground.{{< /bigquote >}}
 
 There is even a second, hidden "river" under the ground. In 2011, a team led by Valiya Hamza, an Indian-born geophysicist at Brazil's National Observatory, announced that they had found [another "river" flowing under the Amazon](https://en.wikipedia.org/wiki/Hamza_River), about 4 kilometres underground. They worked it out from temperature measurements in 241 old oil wells, which suggested water was slowly moving through the rock deep below the surface. It runs about 6,000 kilometres, roughly following the Amazon from west to east, and is 200 to 400 kilometres wide.
 

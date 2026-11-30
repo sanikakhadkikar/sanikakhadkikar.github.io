@@ -1,6 +1,7 @@
 ---
 draft: false
 title: "Rock Bottom"
+title_parts: ["Rock", "Bottom"]
 date: 2026-11-23
 summary: "Life takes on the deepest of challenges in the Challenger Deep."
 cover_credit: "Daiju Azuma, CC BY-SA 2.5, via Wikimedia Commons"
@@ -37,6 +38,8 @@ At the very bottom of the trenches, the krill's place is taken by their crustace
 {{< photo src="cover.jpg" alt="A pale, almost translucent amphipod, a small shrimp-like crustacean with long feathery legs and antennae, against a dark background" caption="*Hirondellea gigas*, the amphipod of the Challenger Deep." by="Daiju Azuma" source="https://commons.wikimedia.org/wiki/File:Hirondellea_gigas.jpg" license="CC BY-SA 2.5" >}}
 
 Here is the part that blew my mind. Like most crustaceans, its shell contains calcium carbonate, which should dissolve at that depth and pressure. In 2019, Japanese scientists found that *H. gigas* [protects its shell with aluminium](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6449124/). It produces a chemical in its gut that pulls aluminium out of the mud it eats, and in alkaline seawater that aluminium turns into a gel that coats its body like a shield. A tiny animal, in total darkness, making its own metal armour.
+
+{{< bigquote >}}A tiny animal, in total darkness, making its own metal armour.{{< /bigquote >}}
 
 ## The deepest fish
 

@@ -1,6 +1,7 @@
 ---
 draft: false
 title: "A New Cold War"
+title_parts: ["A New", "Cold", "War"]
 date: 2026-11-06
 summary: "Hackers are breaking into supermarket fridges, and the Pentagon wants to know if they got into the ones on US military bases too."
 cover_credit: "Wolfmann, CC BY-SA 4.0, via Wikimedia Commons"
@@ -13,6 +14,8 @@ tags:
 ---
 
 Of all the headlines I expected to read this year, "hackers are attacking refrigerators" was not one of them. But here we are. Freezers at US military commissaries mysteriously defrosted, hundreds of supermarkets in France had their fridges cranked up to oven temperatures overnight, and yesterday the US government issued an official warning about it.
+
+{{< bigquote >}}Of all the headlines I expected to read this year, "hackers are attacking refrigerators" was not one of them.{{< /bigquote >}}
 
 ## The commissary mystery
 

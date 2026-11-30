@@ -1,6 +1,7 @@
 ---
 draft: false
 title: "Buy Low, Score High"
+title_parts: ["Buy Low,", "Score", "High"]
 date: 2026-11-11
 summary: "How a football club ended up on the New York Stock Exchange, and why some countries make sure it can never happen to theirs."
 cover_credit: "Arne Müseler, CC BY-SA 3.0 de, via Wikimedia Commons"
@@ -8,8 +9,8 @@ cover_credit_url: "https://commons.wikimedia.org/wiki/File:Manchester_United_Old
 genre: follow-the-money
 math: false
 tags:
-  - popular culture
   - economics
+  - popular culture
 ---
 
 Manchester United, one of the most famous football clubs in the world, is listed on the New York Stock Exchange, right next to companies like Coca-Cola and Nike. Its ticker symbol is MANU. If you have a trading app on your phone, you can buy a share of Manchester United in about thirty seconds. I wanted to know why they listed in New York and whether the owners of any club could do the same.
@@ -43,3 +44,6 @@ In Germany, the [50+1 rule](https://en.wikipedia.org/wiki/50%2B1_rule) says a cl
 Spain went in a different direction. In 1990, a new sports law forced Spanish professional clubs to turn into companies with shareholders. Only four clubs that had healthy finances at the time were [allowed to stay as member-owned associations](https://en.wikipedia.org/wiki/Sociedad_An%C3%B3nima_Deportiva). They were Real Madrid, Barcelona, Athletic Bilbao and Osasuna. These clubs belong to their members, the *socios*, who elect the club president, so nobody can buy them, not the Glazers, not a billionaire, not a country.
 
 That does not mean member ownership is perfect. Members can vote for presidents who make terrible decisions too. The difference is who gets a say afterwards. At a member-owned club, the people who live with the mistakes get to vote on what happens next. At United, fans can buy a share in their club, but they cannot buy a say in it.
+
+
+{{< bigquote >}}At United, fans can buy a share in their club, but they cannot buy a say in it.{{< /bigquote >}}

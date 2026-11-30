@@ -1,5 +1,5 @@
 {{ with .Page.Resources.Get (.Get "src") }}
-<figure class="nc-map-wrap">
+<figure class="nc-map-wrap"{{ with $.Get "width" }} style="max-width:{{ . }};margin-left:auto !important;margin-right:auto !important"{{ end }}>
   {{ .Content | safeHTML }}
   {{ with $.Get "caption" }}<figcaption>{{ . }}</figcaption>{{ end }}
 </figure>

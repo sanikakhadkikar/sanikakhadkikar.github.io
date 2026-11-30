@@ -1,0 +1,3 @@
+{{/* A short side fact that sits in the margin on wide screens and inline on phones.
+Usage: {{< sidenote title="Abyssinia?" >}}the fact{{< /sidenote >}} */}}
+<aside class="nc-sidenote">{{ with .Get "title" }}<b>{{ . }}</b>{{ end }}{{ .Inner | markdownify }}</aside>

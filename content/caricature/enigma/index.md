@@ -1,6 +1,7 @@
 ---
 draft: false
 title: "Before Turing, There Was Rejewski"
+title_parts: ["Before Turing, There Was", "Rejewski"]
 date: 2026-11-09
 summary: "How Marian Rejewski, Jerzy Różycki and Henryk Zygalski cracked Enigma before Bletchley Park."
 cover_credit: "Vintage Fan 5678, CC BY 4.0, via Wikimedia Commons"
@@ -8,8 +9,9 @@ cover_credit_url: "https://commons.wikimedia.org/wiki/File:Enigma_Machine_Rotor_
 genre: lost-history
 math: false
 tags:
+  - technology
   - history
-  - data
+  - politics
 ---
 
 Today I came across the word *bomba*, Polish for "bomb", and learnt that it was the name of a machine built in 1938 by a Polish mathematician called Marian Rejewski to break the German Enigma cipher. My first reaction was confusion. If the Poles had a machine to break Enigma in 1938, then what was Alan Turing doing? I grew up thinking Turing broke Enigma, full stop.
@@ -53,6 +55,8 @@ Alan Turing was not at that meeting, but he was about to inherit everything that
 Turing was not an unknown codebreaker who got lucky. In 1936, at the age of 24, he had published a paper called "[On Computable Numbers](https://en.wikipedia.org/wiki/Alan_Turing)", which described an imaginary machine that could carry out any calculation by following simple rules. We now call it a Turing machine, and it is still the basic model of what a computer is. In the same paper he proved that some problems can never be solved by any machine, however clever, the most famous example being that no program can decide in advance whether every other program will eventually stop. He then did a PhD at Princeton under the logician Alonzo Church. Among mathematicians, he was already someone to watch.
 
 What he brought to Enigma was a way of breaking it that did not depend on the Germans making a mistake. Instead of hunting for the repeated message key, his machine used "cribs", short pieces of text the codebreakers could guess, like a weather report that always started the same way. The Bombe then tested rotor settings against the crib and threw out every setting that led to a logical contradiction, leaving only a handful of possibilities to check by hand. This is why the Bombe kept working after May 1940, when the Polish methods died.
+
+{{< bigquote >}}What he brought to Enigma was a way of breaking it that did not depend on the Germans making a mistake.{{< /bigquote >}}
 
 {{< photo src="bombe.jpg" alt="The back of a large machine covered in rows of round rotating drums" caption="A working rebuild of the Turing–Welchman Bombe at Bletchley Park. Each set of drums imitates an Enigma machine." by="Mike Peel" source="https://commons.wikimedia.org/wiki/File:Bletchley_Park_Bombe_2.jpg" license="CC BY-SA 4.0" license_url="https://creativecommons.org/licenses/by-sa/4.0/" >}}
 

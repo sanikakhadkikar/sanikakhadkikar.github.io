@@ -1,6 +1,7 @@
 ---
 draft: false
 title: "Zip It"
+title_parts: ["", "Zip It"]
 date: 2026-11-21
 summary: "How zipping a file actually makes it smaller, explained with BANANA."
 cover_credit: "Luca Florio, CC BY-SA 3.0, via Wikimedia Commons"
@@ -8,8 +9,8 @@ cover_credit_url: "https://commons.wikimedia.org/wiki/File:Bright_colored_pencil
 genre: rabbit-hole
 math: false
 tags:
-  - technology
   - data
+  - technology
 ---
 
 I zip and unzip files almost every day, and I work with `.h5` files full of gravitational wave data, but until recently I had no idea what happened when a file got "compressed". A computer cannot just throw data away and hope you will not notice, because when you unzip your thesis you need every single comma back. So how does a file get smaller without losing anything? You can see both steps in the word BANANA.
@@ -58,6 +59,8 @@ First comes trick two. The computer scans through the file and, every time it fi
 Then comes trick one. The computer counts which letters and which notes appear most often, builds a Huffman tree, and gives the most common ones the shortest codes. The result is written into the zip file. Unzipping runs both steps backwards. The same method is inside every `.gz` file and every PNG image.
 
 This also explains why zipping a zip file does nothing. After both tricks, the repetition and the uneven letter counts are gone, and what is left looks almost random. There is nothing left to squeeze. In fact, no compression method can shrink every possible file, because there are fewer short files than long ones, so some files have to stay the same size or get bigger. Compression only works because real data, like text, code and images, is full of patterns.
+
+{{< bigquote >}}Compression only works because real data, like text, code and images, is full of patterns.{{< /bigquote >}}
 
 Push that idea to the extreme and you get a zip bomb. The famous [42.zip](https://en.wikipedia.org/wiki/Zip_bomb) is about 42 kilobytes, but it contains five layers of zip files nested inside each other, and if you unzipped all of it, you would get about 4.5 petabytes of data, enough to fill thousands of laptops.
 

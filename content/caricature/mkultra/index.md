@@ -1,6 +1,7 @@
 ---
 draft: false
 title: "The Search for a Mind to Control"
+title_parts: ["The Search for a", "Mind", "to Control"]
 date: 2026-11-16
 summary: "Why the CIA pursued mind control and what former prisoners of war told researchers."
 cover_credit: "David S. Soriano, CC BY-SA 4.0, via Wikimedia Commons"
@@ -8,8 +9,8 @@ cover_credit_url: "https://commons.wikimedia.org/wiki/File:Overriding_the_Psyche
 genre: declassified
 math: false
 tags:
+  - politics
   - history
-  - biology
 ---
 
 This summer, while I was living close to my best friend, the two of us kept each other going with books, buying them together and pushing each other to finish them. I still can't decide whether to thank him with my whole heart or hold a grudge for getting me to read *Tuesdays with Morrie*, which made me cry far more than I was prepared for. What I did notice was how much I relied on that push. Left to myself, I would pick up a book, decide I was too busy with work, and put it down again. But this blog is about making time for your nerdy side anyway, so I am very proud to say that I just finished Holly Jackson's mystery thriller [*Not Quite Dead Yet*](https://www.penguinrandomhouselibrary.com/2025/08/01/fridayreads-not-quite-dead-yet-holly-jackson/) completely on my own. That sent me looking for a mystery outside fiction. I found MKUltra in the CIA's declassified records.
@@ -47,3 +48,6 @@ If brainwashing was not real, why did the prisoners in Korea act the way they di
 The US military drew its own lesson from this. In 1955, President Eisenhower signed a [Code of Conduct](https://www.kunsan.af.mil/News/Article/414344/the-military-code-of-conduct-a-brief-history/) for American soldiers in captivity, and the military created survival and resistance training, known as SERE, that put soldiers through these same pressures so they would recognise them if they were ever captured. The techniques were studied in detail by the sociologist Albert Biderman, whose [chart of coercive methods](https://traces.brynmawr.edu/exhibits/show/brainwashing/intro/serebiderman.html) was taught in that training for decades.
 
 After twenty years, MKUltra had documented ways to frighten people, disorient them and damage their memory. It had failed to demonstrate mind control.
+
+
+{{< bigquote >}}After twenty years, MKUltra had documented ways to frighten people, disorient them and damage their memory.{{< /bigquote >}}

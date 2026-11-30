@@ -1,0 +1,11 @@
+{{/* Big numbers side by side. One per line, number and label split by |. The second number is highlighted.
+Usage:
+{{< stats >}}
+~17,000 | Italian soldiers
+100,000+ | Ethiopian soldiers
+{{< /stats >}} */}}
+<div class="nc-stats">
+{{ range $i, $line := split (trim .Inner "\n ") "\n" }}{{ $parts := split $line "|" }}
+  <div class="nc-stat{{ if eq $i 1 }} nc-stat--hi{{ end }}"><b>{{ trim (index $parts 0) " " }}</b><span>{{ trim (index $parts 1 | default "") " " | markdownify }}</span></div>
+{{ end }}
+</div>

@@ -5,13 +5,14 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,800;0,9..144,900;1,9..144,500;1,9..144,800;1,9..144,900&family=Libre+Franklin:wght@500;600;800&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=Caveat:wght@600;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
 
 {{/* topic colours (first tag), second tape colours, gentle tilts */}}
-{{ $C := dict "geography" "#2f9e8f" "history" "#e4572e" "physics" "#3d7be0" "chemistry" "#0ea5c6" "biology" "#5bb04d" "economics" "#e8a200" "football" "#c2185b" "technology" "#5a5a72" "popular culture" "#ff7a3d" "politics" "#d6336c" "neuroscience" "#e0569b" "essays" "#8e44ad" "poetry" "#8e44ad" }}
+{{ $C := dict "geography" "#0f8b7e" "popular culture" "#be2a9c" "biology" "#4a9a2a" "economics" "#e09400" "technology" "#495057" "politics" "#c92a2a" "history" "#a8552a" "physics" "#1c7ed6" "chemistry" "#7c8c03" "data" "#9c36b5" "essays" "#5f3dc4" "poetry" "#5f3dc4" }}
 {{ $C2 := slice "#ffc93c" "#7b2cbf" "#ff8fb1" "#2f9e8f" "#e4572e" "#3d7be0" }}
 {{ $R := slice "-2" "1.6" "-1.2" "2.2" "-1.6" "1" "-2.4" "1.8" }}
 
 {{ $all := .Pages.ByDate.Reverse }}
 {{ $posts := slice }}
 {{ range $all }}{{ if not .Params.notice }}{{ $posts = $posts | append . }}{{ end }}{{ end }}
+{{ $num := dict }}{{ range $k, $q := $posts }}{{ $num = merge $num (dict $q.RelPermalink (sub (len $posts) $k)) }}{{ end }}
 {{ $top := first 4 $posts }}
 {{ $topLinks := slice }}{{ range $top }}{{ $topLinks = $topLinks | append .RelPermalink }}{{ end }}
 
@@ -54,10 +55,10 @@
     {{ if eq $i 0 }}
      <a class="cn-lead" href="{{ $p.RelPermalink }}" style="{{ $style | safeCSS }}">
        <div class="cn-tx">
-         <div class="cn-meta"><span class="cn-kick" data-filter="{{ $tag | urlize }}" role="button" tabindex="0" title="Show all {{ $tag }} posts">{{ $tag }}</span></div>
+         <div class="cn-meta"><span class="cn-kick" data-filter="{{ $tag | urlize }}" role="button" tabindex="0" title="Show all {{ $tag }} posts">{{ $tag }}</span>{{ with after 1 ($p.Params.tags | default slice) }}<span class="cn-also">{{ range . }}{{ $t := . | lower }}<span class="cn-also-t" style="--t:{{ index $C $t | default "#5a5a72" }}" data-filter="{{ $t | urlize }}" role="button" tabindex="0">{{ $t }}</span>{{ end }}</span>{{ end }}</div>
          <h2>{{ $p.Title }}</h2>
          {{ with $p.Params.summary }}<p class="cn-dek">{{ . }}</p>{{ end }}
-         <span class="cn-by">By Sanika Khadkikar · {{ $p.Date.Format "Jan 2" }}</span>
+         <span class="cn-by">#{{ index $num $p.RelPermalink }} · By Sanika Khadkikar · {{ $p.Date.Format "Jan 2" }}</span>
          <span class="cn-go">Read the story <i>→</i></span>
        </div>
        <figure class="cn-fig"><i class="cn-w cn-w1"></i><i class="cn-w cn-w2"></i>{{ $img }}</figure>
@@ -67,10 +68,10 @@
      <a class="cn-st" href="{{ $p.RelPermalink }}" style="{{ $style | safeCSS }}">
        <figure class="cn-fig"><i class="cn-w cn-w1"></i><i class="cn-w cn-w2"></i>{{ $img }}</figure>
        <div class="cn-tx">
-         <div class="cn-meta"><span class="cn-kick" data-filter="{{ $tag | urlize }}" role="button" tabindex="0" title="Show all {{ $tag }} posts">{{ $tag }}</span></div>
+         <div class="cn-meta"><span class="cn-kick" data-filter="{{ $tag | urlize }}" role="button" tabindex="0" title="Show all {{ $tag }} posts">{{ $tag }}</span>{{ with after 1 ($p.Params.tags | default slice) }}<span class="cn-also">{{ range . }}{{ $t := . | lower }}<span class="cn-also-t" style="--t:{{ index $C $t | default "#5a5a72" }}" data-filter="{{ $t | urlize }}" role="button" tabindex="0">{{ $t }}</span>{{ end }}</span>{{ end }}</div>
          <h2>{{ $p.Title }}</h2>
          {{ with $p.Params.summary }}<p class="cn-dek">{{ . }}</p>{{ end }}
-         <span class="cn-by">{{ $p.Date.Format "Jan 2" }}</span>
+         <span class="cn-by">#{{ index $num $p.RelPermalink }} · {{ $p.Date.Format "Jan 2" }}</span>
          <span class="cn-go">Read the story <i>→</i></span>
        </div>
      </a>
@@ -100,9 +101,9 @@
        {{ $c := index $C $tag | default "#5a5a72" }}
        {{ $tagsAttr := slice }}{{ range (.Params.tags | default (slice "other")) }}{{ $tagsAttr = $tagsAttr | append (. | lower | urlize) }}{{ end }}
        <a class="cn-row{{ if in $topLinks .RelPermalink }} cn-row--top{{ end }}" data-tags=" {{ delimit $tagsAttr " " }} " href="{{ .RelPermalink }}" style="--c:{{ $c | safeCSS }};--c2:{{ index $C2 (mod $j 6) | safeCSS }};--r:{{ index $R (mod (add $j 3) 8) }}deg">
-         <div class="cn-when"><b>{{ .Date.Day }}</b><span>{{ .Date.Format "Jan" }}</span></div>
+         <div class="cn-when"><b>{{ .Date.Day }}</b><span>{{ .Date.Format "Jan" }}</span><i class="cn-no">#{{ index $num .RelPermalink }}</i></div>
          <div class="cn-tx">
-           <div class="cn-meta"><span class="cn-kick" data-filter="{{ $tag | urlize }}" role="button" tabindex="0" title="Show all {{ $tag }} posts">{{ $tag }}</span></div>
+           <div class="cn-meta"><span class="cn-kick" data-filter="{{ $tag | urlize }}" role="button" tabindex="0" title="Show all {{ $tag }} posts">{{ $tag }}</span>{{ with after 1 (.Params.tags | default slice) }}<span class="cn-also">{{ range . }}{{ $t := . | lower }}<span class="cn-also-t" style="--t:{{ index $C $t | default "#5a5a72" }}" data-filter="{{ $t | urlize }}" role="button" tabindex="0">{{ $t }}</span>{{ end }}</span>{{ end }}</div>
            <h3>{{ .Title }}</h3>
            {{ with .Params.summary }}<p class="cn-dek">{{ . }}</p>{{ end }}
            <span class="cn-go">Read <i>→</i></span>

@@ -1,12 +1,15 @@
 ---
 draft: false
 title: "Jumping to Conclusions"
+title_parts: ["Jumping to", "Conclusions"]
 date: 2026-11-26
 summary: "Pop quiz. What's the link between Disney, Steve Jobs and GTA?"
 cover_credit: "Lakkahillo, CC BY-SA 3.0, via Wikimedia Commons"
 cover_credit_url: "https://commons.wikimedia.org/wiki/File:Lemmus_lemmus_in_Kevo_Strict_Nature_Reserve.jpg"
 math: false
-tags: []
+tags:
+  - popular culture
+  - biology
 ---
 
 I randomly came across Norway lemmings this week, and until then I had no idea what they even were. It turns out a Norway lemming is a small, chubby rodent that lives in the mountains and tundra of Scandinavia, and it comes with one of the most famous animal myths in the world, that lemmings follow each other off cliffs. We even call people who blindly follow the crowd "***lemmings***". Except lemmings don't actually do this. And the myth has a surprisingly long reach, from a fake Disney documentary to Steve Jobs and the studio that makes GTA.
@@ -30,6 +33,8 @@ So where did the cliffs come from? Mostly from Walt Disney.
 In 1958, Disney released *White Wilderness*, a nature documentary about the Arctic that went on to win the Academy Award for Best Documentary. Its most famous scene shows lemmings marching to the edge of a cliff and leaping into the sea. None of it was real. It was filmed in Alberta, a landlocked Canadian province with no sea and no native lemmings. The crew [bought lemmings from Manitoba](https://gizmodo.com/lemmings-dont-commit-mass-suicide-disney-pushed-them-o-1614038696), ran them on a turntable to make a small group look like a huge migration, and then pushed them off a cliff into the Bow River.
 
 The truth came out in 1982, when the Canadian show *The Fifth Estate* investigated it in an episode called "Cruel Camera". By then, millions of people had grown up believing lemmings were suicidal. Honestly, this is disgusting and inhuman. A crew threw live animals off a cliff to fake a story about them, and the film won an Oscar. As far as I could find, Disney never faced any real consequences for it.
+
+{{< bigquote >}}A crew threw live animals off a cliff to fake a story about them, and the film won an Oscar.{{< /bigquote >}}
 
 ## The ad that walked off a cliff
 

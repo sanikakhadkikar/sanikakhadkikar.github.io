@@ -1,6 +1,7 @@
 ---
 draft: false
 title: "Check My List or Check Out?"
+title_parts: ["Check My List or", "Check Out?"]
 date: 2026-11-24
 summary: "I asked three generations what they like about their partners."
 genre: hot-take
@@ -52,3 +53,6 @@ The last couple of months have been some of the hardest of my life, and they tau
 {{< photo src="grovyle.png" alt="A Pokémon Mystery Dungeon style screenshot of Dialga, Grovyle, Celebi and Dusknoir on an icy mountain, with a dialogue box where Grovyle says: Regret is proof you've grown. The fact that you wish you had done better means you are already someone who would." caption="This screenshot is fake. Grovyle never actually says this in *Pokémon Mystery Dungeon*, but it still resonates with me, haha." credit="Shared online, original creator unknown" >}}
 
 Compatibility is overrated. You love the people, not what they bring to the table.
+
+
+{{< bigquote >}}You love the people, not what they bring to the table.{{< /bigquote >}}

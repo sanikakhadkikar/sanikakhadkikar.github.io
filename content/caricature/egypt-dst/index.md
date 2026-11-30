@@ -1,6 +1,7 @@
 ---
 draft: false
 title: "Energy Saving Time"
+title_parts: ["Energy", "Saving", "Time"]
 date: 2026-11-04
 summary: "Egypt brought back daylight saving time in 2023 to cut energy use and export more gas."
 cover_credit: "Spottedviper, CC BY-SA 4.0, via Wikimedia Commons"
@@ -10,6 +11,7 @@ math: false
 tags:
   - geography
   - economics
+  - history
 ---
 
 I missed more meetings than I would like to admit last week. Europe turned its clocks back on October 25, but the US only did it on November 1, so for one whole week every transatlantic meeting was an hour off from where my brain thought it was. While I was busy apologising to collaborators, I started wondering which countries even bother with daylight saving time, and I found out something strange. Egypt is the [only country in Africa](https://www.pewresearch.org/short-reads/2023/10/26/most-countries-dont-observe-daylight-saving-time/) that does it.
@@ -37,6 +39,8 @@ After the 2011 revolution, the transitional government abolished it. It came bac
 When the government restored it in 2023, the stated reason was to [save energy](https://www.thenationalnews.com/mena/egypt/2023/03/01/egypt-to-restore-daylight-savings-time-after-a-decade/) at a time when fuel had become expensive after Russia's invasion of Ukraine. The less natural gas Egypt burns in its own power plants, the more it can sell to Europe for much-needed foreign currency. Egypt had exported around $600 million of gas to Europe the year before and was hoping to reach $1 billion, and the electricity ministry estimated the clock change would save about [$25 million](https://www.egyptindependent.com/daylight-savings-time-comes-to-egypt-on-april-26/) worth of gas.
 
 This doesn't completely make sense to me though, because the heat is the same no matter what the clock says. In a hot country, the biggest demand on the power grid is not lights, it's air conditioning. Shifting the clock means people are home and awake during the hottest part of the evening, possibly running their air conditioners even more. And there is research suggesting exactly that. When parts of Indiana adopted daylight saving time, economists used it as a natural experiment and found that it actually [increased household electricity use by about 1%](https://www.nber.org/system/files/working_papers/w14429/w14429.pdf), mostly because the savings on lighting were wiped out by extra heating and cooling. Egypt's own electricity ministry reached a similar conclusion back in 2015, which might explain why the country keeps switching it on and off.
+
+{{< bigquote >}}In a hot country, the biggest demand on the power grid is not lights, it's air conditioning.{{< /bigquote >}}
 
 ## Morocco's clocks
 

@@ -228,3 +228,9 @@ a:hover .cn-go i, a:focus-visible .cn-go i { transform: translateX(5px); }
 .cn-site .cn-mast h1 a.cn-home em { font: inherit !important; }
 .cn-site .cn-dl a.cn-home:hover, .cn-site .cn-dl a.cn-home:focus-visible { color: #ffc93c !important; outline: none; }
 .cn-site .cn-mast h1 a.cn-home:hover { opacity: .85; }
+/* second row: other fields a post is cross-listed under */
+.cn-meta { flex-wrap: wrap; }
+.cn-also { display: flex; flex-wrap: wrap; gap: 6px; flex-basis: 100%; margin-top: 6px; }
+.cn-site .cn-also-t { font: 800 9.5px var(--label) !important; letter-spacing: .12em; text-transform: uppercase; color: var(--t) !important; border: 1.5px solid var(--t); border-radius: 999px; padding: 2px 8px; cursor: pointer; background: rgba(255,255,255,.55); }
+.cn-site .cn-also-t:hover, .cn-site .cn-also-t:focus-visible { background: var(--t); color: #fff !important; outline: none; }
+.cn-site .cn-when i.cn-no { display: block; margin-top: 8px; font: 800 10.5px var(--label) !important; font-style: normal !important; letter-spacing: .1em; color: var(--muted); }

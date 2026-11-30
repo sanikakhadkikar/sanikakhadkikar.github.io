@@ -2,25 +2,49 @@
 
 {{ $nc := resources.Get "css/notcringe.css" | fingerprint }}
 <link rel="stylesheet" href="{{ $nc.RelPermalink }}">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=Libre+Franklin:wght@500;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=DM+Serif+Display:ital@0;1&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,700;1,6..96,400;1,6..96,500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
 
-<div class="nc-paper nc-topic--{{ index (.Params.tags | default (slice "other")) 0 | lower | urlize }}">
+{{ $topicName := index (.Params.tags | default (slice "other")) 0 | lower }}
+{{ $topic := $topicName | urlize }}
+{{ $C := dict "geography" "#2f9e8f" "history" "#e4572e" "physics" "#3d7be0" "chemistry" "#0ea5c6" "biology" "#5bb04d" "economics" "#e8a200" "technology" "#5a5a72" "politics" "#d6336c" "popular culture" "#ff7a3d" "essays" "#8e44ad" "poetry" "#8e44ad" }}
+{{ $c := index $C $topicName | default "#5a5a72" }}
+{{ $cover := .Resources.GetMatch "cover.*" }}
+
+<div class="nc-paper nc-chic nc-topic--{{ $topic }}{{ if $cover }} nc-chic--spread{{ end }}" style="--c:{{ $c | safeCSS }}">
+
+  {{ $n := 0 }}{{ range .CurrentSection.RegularPages }}{{ if and (not .Params.notice) (le .Date $.Date) }}{{ $n = add $n 1 }}{{ end }}{{ end }}
+  <div class="nc-spread">
+    <div class="nc-spread-tx">
+      <a class="nc-back" href="{{ "/caricature/" | relURL }}">← Caricature of a Nerd</a>
+      {{/* title_parts in the front matter splits the headline magazine style: [small, BIG, italic] */}}
+      {{ with .Params.title_parts }}
+      <h1 class="nc-headline nc-headline--parts">
+        <span class="nc-hp-small">{{ index . 0 }}</span>
+        <span class="nc-hp-big">{{ index . 1 }}</span>
+        {{ if gt (len .) 2 }}<span class="nc-hp-it">{{ index . 2 }}</span>{{ end }}
+      </h1>
+      {{ else }}
+      <h1 class="nc-headline">{{ $.Title }}</h1>
+      {{ end }}
+      {{ with .Params.summary }}<p class="nc-dek">{{ . }}</p>{{ end }}
+      <div class="nc-byline">#{{ $n }} · By Sanika Khadkikar · {{ .Date.Format "January 2, 2006" }} · {{ .ReadingTime }} min read</div>
+    </div>
+    {{ with $cover }}
+    {{ $img := .Fill "1000x1300 Center q82 jpg" }}
+    <figure class="nc-spread-img"><img src="{{ $img.RelPermalink }}" alt="">
+      {{ with $.Params.cover_credit }}<figcaption>{{ if $.Params.cover_credit_url }}<a href="{{ $.Params.cover_credit_url }}">{{ . }}</a>{{ else }}{{ . }}{{ end }}</figcaption>{{ end }}
+    </figure>
+    {{ end }}
+  </div>
+
   <article class="nc-article">
-
-    <a class="nc-back" href="{{ "/caricature/" | relURL }}">← Caricature of a Nerd</a>
-
-    <div>{{ partial "notcringe-kicker.html" . }}</div>
-    <h1 class="nc-headline">{{ .Title }}</h1>
-    {{ with .Params.summary }}<p class="nc-dek">{{ . }}</p>{{ end }}
-    <div class="nc-byline">By Sanika Khadkikar · {{ .Date.Format "January 2, 2006" }} · {{ .ReadingTime }} min read</div>
-
-    {{ with .Resources.GetMatch "featured*" }}<img class="nc-hero" src="{{ .RelPermalink }}" alt="{{ $.Title }}" />{{ end }}
 
     <div class="nc-body">
       {{ .Content }}
     </div>
 
     <div class="nc-endmark">■ ■ ■</div>
+
 
   </article>
 </div>
