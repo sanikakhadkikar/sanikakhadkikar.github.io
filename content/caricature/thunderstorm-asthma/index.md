@@ -1,7 +1,7 @@
 ---
 draft: false
 title: "Under the Weather"
-date: 2026-11-30
+date: 2026-12-01
 summary: "A thunderstorm that gave thousands of people asthma, and the weather forecasts for migraines and aching joints."
 cover_credit: "Stefan Klein, CC BY-SA 4.0, via Wikimedia Commons"
 cover_credit_url: "https://commons.wikimedia.org/wiki/File:Lightning_and_a_Shelf_Cloud.jpg"
