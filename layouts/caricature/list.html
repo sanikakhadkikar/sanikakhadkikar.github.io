@@ -203,7 +203,13 @@
     }, { passive: true });
     ['touchstart', 'pointerdown'].forEach(function (ev) { secs.addEventListener(ev, function () { paused = true; clearTimeout(timer); timer = setTimeout(function () { paused = false; }, 8000); }, { passive: true }); });
     if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      setInterval(function () { if (!paused && !document.hidden && !site.classList.contains('cn-filtering')) show(idx + 1); }, 2100);
+      /* linger longer on the first card (the newest spotlight post), then move on quicker */
+      (function tick() {
+        setTimeout(function () {
+          if (!paused && !document.hidden && !site.classList.contains('cn-filtering')) show(idx + 1);
+          tick();
+        }, idx === 0 ? 5000 : 2100);
+      })();
     }
   }
   /* phones: nudge the field bar once so people see it scrolls */
