@@ -45,5 +45,3 @@ The best example is turkey tails, the fatty back end of a turkey that Americans 
 
 Personal choices still exist in Nauru, the same as anywhere. But choices are made from what is available, and Nauru's options were shaped long before anyone living there today was born. A century of mining that fed other countries' farms took away the island's own ability to grow food. The money that was supposed to replace it was lost. What was left was an island that has to import almost everything it eats, at the end of a very long shipping route. Calling Nauru the fattest country in the world makes it sound like a punchline, when it is really the bill for a century of mining.
 
-
-{{< bigquote >}}Calling Nauru the fattest country in the world makes it sound like a punchline, when it is really the bill for a century of mining.{{< /bigquote >}}

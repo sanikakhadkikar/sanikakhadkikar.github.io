@@ -1,6 +1,7 @@
 ---
 draft: false
 title: "A Is for Ox"
+title_parts: ["A Is for", "Ox"]
 date: 2026-11-27
 summary: "Turn the letter A upside down and you get an ox."
 cover_credit: "Onceinawhile, CC BY-SA 4.0, via Wikimedia Commons"

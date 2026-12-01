@@ -514,3 +514,5 @@ html:has(.nc-paper) footer a { text-decoration: underline !important; }
 .nc-paper .nc-evo b { font: 900 3rem/1.1 "Playfair Display", Georgia, serif !important; color: #211a2e; }
 .nc-paper .nc-evo i { grid-column: 1 / 2; font: 700 12px "Libre Franklin", sans-serif !important; font-style: normal !important; letter-spacing: .08em; text-transform: uppercase; color: #6a5f6e; margin-top: 4px; }
 .nc-paper .nc-evo em { grid-column: 3 / -1; justify-self: start; font: 400 13.5px/1.35 "Source Serif 4", Georgia, serif !important; font-style: italic !important; color: #3d3346; margin-top: 4px; }
+.nc-chic .nc-headline { max-width: 100%; overflow-wrap: anywhere; }
+.nc-chic .nc-spread, .nc-chic .nc-spread-tx, .nc-chic .nc-headline, .nc-chic .nc-headline span { min-width: 0; max-width: 100%; }

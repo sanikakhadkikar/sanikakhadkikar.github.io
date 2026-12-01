@@ -29,8 +29,6 @@ The lesser short-tailed bat spends a lot of its time [on the ground](https://en.
 
 With no mammals around, birds took over many of their jobs. Elsewhere in the world, grazing grass, browsing trees, digging for worms and hunting large prey are mostly done by mammals. In New Zealand, birds did all of it, and many of them stopped flying because there was nothing on the ground to escape from.
 
-{{< bigquote >}}In New Zealand, birds did all of it, and many of them stopped flying because there was nothing on the ground to escape from.{{< /bigquote >}}
-
 <div class="nc-photo-row">
 <div style="flex: 1.361">{{< photo src="takahe.jpg" alt="A takahē, a plump flightless bird with deep blue and green feathers, a large red beak and red legs, walking on grass" caption="A takahē, the grazing bird of the Southern Alps." by="Bernard Spragg" source="https://commons.wikimedia.org/wiki/File:South_Island_Takahe._(Porphyrio_hochstetteri)_(8177479445).jpg" license="CC0" >}}</div>
 <div style="flex: 0.625">{{< photo src="moa.jpg" alt="An old illustration of a man in academic robes standing next to a giant moa skeleton whose legs alone reach his chest" caption="Richard Owen, who first described the moa, beside a giant moa skeleton." credit="Illustration by Joseph Smit, via Wikimedia Commons, public domain" credit_url="https://commons.wikimedia.org/wiki/File:Owen_Moa.jpg" >}}</div>

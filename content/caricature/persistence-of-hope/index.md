@@ -1,6 +1,7 @@
 ---
 draft: false
 title: "The Persistence of Hope"
+title_parts: ["The Persistence of", "Hope"]
 date: 2026-11-30
 summary: "Is hope the trying, or the reason we try? A hard year, a hobbit and a few answers."
 cover_credit: "Martin Sattler, CC0, via Wikimedia Commons"

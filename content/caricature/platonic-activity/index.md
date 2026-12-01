@@ -1,6 +1,7 @@
 ---
 draft: false
 title: "Platonic Activity"
+title_parts: ["", "Platonic", "activity"]
 date: 2026-11-28
 summary: "Crowded tectonic plates gave us Frankenstein, the bicycle and a shorter day."
 cover_credit: "Parker & Coward, public domain, via Wikimedia Commons"

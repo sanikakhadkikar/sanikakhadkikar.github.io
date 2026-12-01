@@ -46,8 +46,6 @@ That becomes dangerous once people start treating the odds as truth. A powerful 
 
 When the US and Israel struck Iran this year, Reuters found hundreds of millions of dollars riding on [contracts about the timing of the attacks and on Ayatollah Khamenei's removal](https://www.cbc.ca/news/business/prediction-market-bets-iran-strikes-insider-trading-allegations-9.7112463), and Polymarket paid out to the people who bet he would be gone. Critics started calling these [death markets](https://edition.cnn.com/2026/03/07/politics/iran-war-prediction-markets-polymarket-kalshi), and Polymarket only pulled a bet on whether a nuclear weapon would be detonated [after a huge backlash](https://www.theblock.co/post/392161/polymarket-removes-nuclear-detonation-market). When a war becomes something you can win or lose money on, people's attention shifts from the people dying to their own profit and loss. It reminds me of the crowds at the Colosseum, paying to watch fatal fights.
 
-{{< bigquote >}}When a war becomes something you can win or lose money on, people's attention shifts from the people dying to their own profit and loss.{{< /bigquote >}}
-
 ## So am I betting?
 
 I'm sitting this out. The rules are still being fought over, and I know far more about JWST observing cycles than I do about world politics. Betting with half the knowledge is how you end up on the wrong side of the people who have all of it. Regardless, the markets are giving Democrats a [78% chance of taking the Senate and 95% for the House](https://variety.com/2026/digital/news/midterm-elections-odds-prediction-spending-house-and-senate-1236938339/), so they are calling a blue wave tomorrow, and I cannot wait to see if they are right.

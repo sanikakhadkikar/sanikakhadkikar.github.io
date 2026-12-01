@@ -37,8 +37,6 @@ That was not unusual for the Andamans. The Great Andamanese, the people of the m
 
 After independence, Indian anthropologists tried a gentler approach, leaving coconuts, bananas and pots on the beach for decades. On 4 January 1991, it finally worked. A team led by T. N. Pandit, with the anthropologist [Madhumala Chattopadhyay](https://www.nationalgeographic.com/culture/article/first-woman-chattopadhyay-contact-sentinelese-andaman), watched the Sentinelese wade out into the water, unarmed, and take coconuts from their hands. It is still the only friendly meeting on record. Pandit himself has always said the Sentinelese are [not hostile by nature](https://theprint.in/feature/sentinelese-are-peace-loving-leave-them-alone-says-anthropologist-who-has-met-them/154548). They are people who have decided, quite reasonably, to be left alone.
 
-{{< bigquote >}}They are people who have decided, quite reasonably, to be left alone.{{< /bigquote >}}
-
 India stopped the gift visits soon after, and the encounters since have been short and tense. After the 2004 tsunami, which lifted the whole island by up to two metres, a Coast Guard helicopter flew over to check on them, and a man walked out onto the beach and [aimed an arrow at it](https://www.nbcnews.com/id/6786476/ns/world_news-tsunami_a_year_later/t/stone-age-cultures-survive-tsunami-waves/). In 2006, two fishermen poaching near the reef drifted ashore and were killed. Then came Chau in 2018. And in 2025, an American YouTuber landed on the beach, left a can of Diet Coke and a coconut, blew a whistle, filmed himself, and was [arrested two days later](https://www.cbsnews.com/news/us-tourist-remote-tribe-forbidden-north-sentinel-island-india).
 
 ## Why don't they leave?

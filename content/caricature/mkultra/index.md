@@ -49,5 +49,3 @@ The US military drew its own lesson from this. In 1955, President Eisenhower sig
 
 After twenty years, MKUltra had documented ways to frighten people, disorient them and damage their memory. It had failed to demonstrate mind control.
 
-
-{{< bigquote >}}After twenty years, MKUltra had documented ways to frighten people, disorient them and damage their memory.{{< /bigquote >}}

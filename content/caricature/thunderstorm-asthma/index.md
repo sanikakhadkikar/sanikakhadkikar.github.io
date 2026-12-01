@@ -1,6 +1,7 @@
 ---
 draft: false
 title: "Under the Weather"
+title_parts: ["Under the", "Weather"]
 date: 2026-12-01
 summary: "A thunderstorm that gave thousands of people asthma, and the weather forecasts for migraines and aching joints."
 cover_credit: "Stefan Klein, CC BY-SA 4.0, via Wikimedia Commons"

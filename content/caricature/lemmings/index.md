@@ -34,8 +34,6 @@ In 1958, Disney released *White Wilderness*, a nature documentary about the Arct
 
 The truth came out in 1982, when the Canadian show *The Fifth Estate* investigated it in an episode called "Cruel Camera". By then, millions of people had grown up believing lemmings were suicidal. Honestly, this is disgusting and inhuman. A crew threw live animals off a cliff to fake a story about them, and the film won an Oscar. As far as I could find, Disney never faced any real consequences for it.
 
-{{< bigquote >}}A crew threw live animals off a cliff to fake a story about them, and the film won an Oscar.{{< /bigquote >}}
-
 ## The ad that walked off a cliff
 
 The myth was so well known by the 1980s that Apple built an entire advert around it.

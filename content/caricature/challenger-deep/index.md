@@ -39,8 +39,6 @@ At the very bottom of the trenches, the krill's place is taken by their crustace
 
 Here is the part that blew my mind. Like most crustaceans, its shell contains calcium carbonate, which should dissolve at that depth and pressure. In 2019, Japanese scientists found that *H. gigas* [protects its shell with aluminium](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6449124/). It produces a chemical in its gut that pulls aluminium out of the mud it eats, and in alkaline seawater that aluminium turns into a gel that coats its body like a shield. A tiny animal, in total darkness, making its own metal armour.
 
-{{< bigquote >}}A tiny animal, in total darkness, making its own metal armour.{{< /bigquote >}}
-
 ## The deepest fish
 
 {{< photo float="left" src="snailfish.jpg" alt="Three photos of the Mariana snailfish, a pale pink, tadpole-shaped fish with soft, almost see-through skin, including a group of them gathered around a bait" caption="The Mariana snailfish, one of the deepest-living fish ever found. A and B were filmed alive in the trench, with B showing a group gathered around a bait along with amphipods. C is a snailfish after it was brought up to the surface." credit="Gerringer et al. (2017), CC BY 3.0, via Wikimedia Commons" credit_url="https://commons.wikimedia.org/wiki/File:Pseudoliparis_swirei.png" >}}

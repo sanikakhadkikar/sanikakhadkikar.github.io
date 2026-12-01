@@ -60,8 +60,6 @@ Then comes trick one. The computer counts which letters and which notes appear m
 
 This also explains why zipping a zip file does nothing. After both tricks, the repetition and the uneven letter counts are gone, and what is left looks almost random. There is nothing left to squeeze. In fact, no compression method can shrink every possible file, because there are fewer short files than long ones, so some files have to stay the same size or get bigger. Compression only works because real data, like text, code and images, is full of patterns.
 
-{{< bigquote >}}Compression only works because real data, like text, code and images, is full of patterns.{{< /bigquote >}}
-
 Push that idea to the extreme and you get a zip bomb. The famous [42.zip](https://en.wikipedia.org/wiki/Zip_bomb) is about 42 kilobytes, but it contains five layers of zip files nested inside each other, and if you unzipped all of it, you would get about 4.5 petabytes of data, enough to fill thousands of laptops.
 
 ## So what are .tar and .h5?

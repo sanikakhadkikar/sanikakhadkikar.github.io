@@ -32,8 +32,6 @@ I am not writing this article because I was intrigued by the theory. I am writin
 
 England had provided food and support to the poor since the Elizabethan Poor Law of 1601. In 1834, that was overhauled by the [Poor Law Amendment Act](https://en.wikipedia.org/wiki/Poor_Law_Amendment_Act_1834), shaped by a commission dominated by Malthusian economists, who argued that helping the poor only encouraged them to have more children and drained resources. Relief now meant entering a workhouse, with conditions made deliberately miserable so that fewer people would ask for help. In other words, if you did not prove worthy enough to have a seat at the table, you should not be at it.
 
-{{< bigquote >}}In other words, if you did not prove worthy enough to have a seat at the table, you should not be at it.{{< /bigquote >}}
-
 A decade later, during the Irish potato famine of the 1840s, the same thinking shaped the response. Charles Trevelyan, the British official in charge of relief, insisted on enforcing the poor law and [made the workhouse the only help available](https://www.historyplace.com/worldhistory/famine/ruin.htm) to able-bodied men, while food continued to be exported from Ireland. Around a million people died. The more I read, the more horrifying and inhuman it got.
 
 ## From Malthus to eugenics

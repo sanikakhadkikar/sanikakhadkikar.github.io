@@ -45,5 +45,3 @@ Spain went in a different direction. In 1990, a new sports law forced Spanish pr
 
 That does not mean member ownership is perfect. Members can vote for presidents who make terrible decisions too. The difference is who gets a say afterwards. At a member-owned club, the people who live with the mistakes get to vote on what happens next. At United, fans can buy a share in their club, but they cannot buy a say in it.
 
-
-{{< bigquote >}}At United, fans can buy a share in their club, but they cannot buy a say in it.{{< /bigquote >}}

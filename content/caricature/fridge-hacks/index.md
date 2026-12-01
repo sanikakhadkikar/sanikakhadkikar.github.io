@@ -15,8 +15,6 @@ tags:
 
 Of all the headlines I expected to read this year, "hackers are attacking refrigerators" was not one of them. But here we are. Freezers at US military commissaries mysteriously defrosted, hundreds of supermarkets in France had their fridges cranked up to oven temperatures overnight, and yesterday the US government issued an official warning about it.
 
-{{< bigquote >}}Of all the headlines I expected to read this year, "hackers are attacking refrigerators" was not one of them.{{< /bigquote >}}
-
 ## The commissary mystery
 
 Commissaries are the grocery stores on US military bases, run by the Defense Commissary Agency. In late August, within days of each other, the refrigeration at [at least six commissaries](https://www.stripes.com/theaters/us/2026-09-01/army-cid-investigates-commissary-refrigerator-outages-22721718.html) failed, at Fort Irwin and Travis Air Force Base in California, F.E. Warren in Wyoming, Fort Huachuca in Arizona, Naval Station Newport in Rhode Island and Columbus Air Force Base in Mississippi. Some of the appliances had switched themselves into defrost mode, spoiling thousands of dollars of meat, dairy, produce and frozen food. The stores stayed open, but only for dry goods.

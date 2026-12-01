@@ -22,8 +22,6 @@ Walter Kaufmann, a structural engineer at ETH Zurich, points to [two problems](h
 
 Flooding makes bridge foundations difficult to build. Every year, the river rises by more than [9 metres](https://en.wikipedia.org/wiki/Amazon_River) in the rainy season and spills into the forest around it. In the wet season, the flooded area grows from about 110,000 square kilometres to about 350,000, roughly the size of Germany. The banks are soft, muddy and constantly being reshaped by the water. A bridge needs solid ground to stand on, and the Amazon keeps moving the ground.
 
-{{< bigquote >}}A bridge needs solid ground to stand on, and the Amazon keeps moving the ground.{{< /bigquote >}}
-
 There is even a second, hidden "river" under the ground. In 2011, a team led by Valiya Hamza, an Indian-born geophysicist at Brazil's National Observatory, announced that they had found [another "river" flowing under the Amazon](https://en.wikipedia.org/wiki/Hamza_River), about 4 kilometres underground. They worked it out from temperature measurements in 241 old oil wells, which suggested water was slowly moving through the rock deep below the surface. It runs about 6,000 kilometres, roughly following the Amazon from west to east, and is 200 to 400 kilometres wide.
 
 {{< inline-svg src="hamza.svg" caption="A rough sketch of the Amazon and the Hamza flow beneath it, based on the figures reported by Hamza's team." >}}

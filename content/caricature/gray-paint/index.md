@@ -16,8 +16,6 @@ tags:
 
 PPG and Sherwin-Williams are selling paint to data center builders. The buildings need coatings from floor to ceiling, and the color is usually gray.
 
-{{< bigquote >}}The buildings need coatings from floor to ceiling, and the color is usually gray.{{< /bigquote >}}
-
 ## Why does a data center need paint?
 
 Not for the looks. Almost all of it is gray, and the color is mostly incidental, since tech companies are basically painting gray concrete and gray steel with more gray in buildings that hardly anyone ever walks into. [PPG](https://www.morningbrew.com/stories/paint-companies-gray-paint-for-data-centers) apparently offers its data center customers shades called light gray, gray and dark gray.

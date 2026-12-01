@@ -29,8 +29,6 @@ The trouble was Article 17. In the Amharic version, the one Menelik read, Ethiop
 
 That one word turned a friendly offer into a claim that Ethiopia was an Italian protectorate, and a few months later Italy told the governments of Europe exactly that, asking them to deal with Ethiopia only through Rome. Most of them went along with it, although Russia and the Ottoman Empire refused. When Menelik found out what his treaty supposedly said, he rejected it, and Italy decided to take Ethiopia by force.
 
-{{< bigquote by="Article 17 of the Treaty of Wuchale" >}}In the Amharic version, Ethiopia *could* let Italy handle its foreign affairs. In the Italian version, it *had to*.{{< /bigquote >}}
-
 ## Adwa
 
 On 1 March 1896, the two armies met near the town of [Adwa](https://en.wikipedia.org/wiki/Battle_of_Adwa) in northern Ethiopia. Italy had around 15,000 to 18,000 soldiers. Ethiopia had somewhere between 73,000 and more than 100,000, led by Menelik and his wife, Empress Taytu Betul.

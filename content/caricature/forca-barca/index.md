@@ -29,8 +29,6 @@ The whole Barça philosophy, inherited from Johan Cruyff, is built on triangles.
 
 The way I think about it is optics. The player with the ball is a light source, every possible pass is a ray, and every defender is an opaque object that casts a shadow. Coaches call this the defender's "cover shadow". A teammate standing in that shadow cannot be reached, so the whole game is about stepping out of the shadow and back into the light.
 
-{{< bigquote >}}The player with the ball is a light source, every possible pass is a ray, and every defender is an opaque object that casts a shadow.{{< /bigquote >}}
-
 {{< inline-svg src="cover-shadow.svg" caption="The shaded area shows where the defender blocks a direct pass." >}}
 
 This decides who Barça pick for each position. If everything depends on quick passes in tight spaces, the midfielders need to receive and pass with very few touches, turn under pressure and constantly reposition to open new angles. That is why a midfield of relatively small, technical players like Xavi, Iniesta and Busquets could dominate much bigger ones. Busquets, standing just in front of the defence, was the "pivot" who received the ball from the defenders and kept it moving. The full-backs, Jordi Alba and Dani Alves, needed huge stamina, because in this system they spent the game running up and down the whole length of the pitch, defending one minute and attacking down the wing the next.

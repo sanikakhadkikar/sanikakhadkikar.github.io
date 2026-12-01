@@ -25,8 +25,6 @@ Technetium-99m is almost perfect for imaging. It gives off gamma rays at an ener
 
 The OECD's Nuclear Energy Agency counts [more than 40 million medical procedures](https://oecd-nea.org/upload/docs/application/pdf/2025-10/7743_medical_radioisotopes_supply_rev.pdf) a year that rely on molybdenum-99. If you have ever had a bone scan or a heart scan, there is a good chance technetium was involved and nobody mentioned it.
 
-{{< bigquote >}}If you have ever had a bone scan or a heart scan, there is a good chance technetium was involved and nobody mentioned it.{{< /bigquote >}}
-
 ## Milking the moly cow
 
 Half of any batch of technetium-99m is gone in about 6 hours, and even molybdenum-99 loses half of itself every 66 hours or so, which means nobody can make a big batch and keep it for later.

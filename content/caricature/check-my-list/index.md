@@ -54,5 +54,3 @@ The last couple of months have been some of the hardest of my life, and they tau
 
 Compatibility is overrated. You love the people, not what they bring to the table.
 
-
-{{< bigquote >}}You love the people, not what they bring to the table.{{< /bigquote >}}

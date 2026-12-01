@@ -49,4 +49,21 @@
   </article>
 </div>
 
+
+<script>
+/* shrink the big word in split headlines until it fits the screen width */
+(function () {
+  function fit() {
+    document.querySelectorAll('.nc-hp-big').forEach(function (el) {
+      el.style.fontSize = '';
+      var box = el.parentElement.clientWidth, size = parseFloat(getComputedStyle(el).fontSize), guard = 60;
+      el.style.whiteSpace = 'nowrap'; el.style.display = 'inline-block';
+      while (el.scrollWidth > box && size > 16 && guard--) { size *= 0.94; el.style.fontSize = size + 'px'; }
+      el.style.display = 'block';
+    });
+  }
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit); else window.addEventListener('load', fit);
+  window.addEventListener('resize', fit);
+})();
+</script>
 {{ end }}

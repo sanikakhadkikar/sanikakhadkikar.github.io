@@ -1,6 +1,7 @@
 ---
 draft: false
 title: "Yellow Card"
+title_parts: ["", "Yellow", "card"]
 date: 2026-11-29
 summary: "The disease behind my vaccine helped sell Louisiana and dig the Panama Canal."
 cover_credit: "James Gathany, CDC, public domain, via Wikimedia Commons"

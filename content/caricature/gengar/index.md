@@ -39,8 +39,6 @@ The aftermath was huge. The episode was never shown again anywhere in the world,
 
 Night Shade wraps the opponent in a frightening shadow. There is no ghost involved in the real version, but darkness really does change how our brains react to threats.
 
-{{< bigquote >}}There is no ghost involved in the real version, but darkness really does change how our brains react to threats.{{< /bigquote >}}
-
 Scientists measure this using the startle reflex, the involuntary blink and flinch you do when you hear a sudden loud noise. It cannot be faked, and it gets stronger when you are anxious, which makes it a good way to measure fear. In [one 2007 study](https://pmc.ncbi.nlm.nih.gov/articles/PMC2093988/), researchers played loud bursts of noise to volunteers sitting in light and in darkness, and found the startle was significantly stronger in the dark. After the volunteers were stressed by having to give a speech and count backwards out loud, the effect of darkness grew even bigger. Nobody in the room was in danger. The brain treats darkness as dangerous by default, which makes sense for a species that spent most of its history unable to see predators at night.
 
 ## Hypnosis

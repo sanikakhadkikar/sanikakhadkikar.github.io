@@ -56,8 +56,6 @@ Turing was not an unknown codebreaker who got lucky. In 1936, at the age of 24, 
 
 What he brought to Enigma was a way of breaking it that did not depend on the Germans making a mistake. Instead of hunting for the repeated message key, his machine used "cribs", short pieces of text the codebreakers could guess, like a weather report that always started the same way. The Bombe then tested rotor settings against the crib and threw out every setting that led to a logical contradiction, leaving only a handful of possibilities to check by hand. This is why the Bombe kept working after May 1940, when the Polish methods died.
 
-{{< bigquote >}}What he brought to Enigma was a way of breaking it that did not depend on the Germans making a mistake.{{< /bigquote >}}
-
 {{< photo src="bombe.jpg" alt="The back of a large machine covered in rows of round rotating drums" caption="A working rebuild of the Turing–Welchman Bombe at Bletchley Park. Each set of drums imitates an Enigma machine." by="Mike Peel" source="https://commons.wikimedia.org/wiki/File:Bletchley_Park_Bombe_2.jpg" license="CC BY-SA 4.0" license_url="https://creativecommons.org/licenses/by-sa/4.0/" >}}
 
 The first [Bombe](https://en.wikipedia.org/wiki/Bombe) was installed in March 1940. Turing's colleague Gordon Welchman then added a component called the diagonal board, which cut down the number of settings to check enormously, and from August 1940 every Bombe had it. This is why the machine is often called the Turing–Welchman Bombe. Around 200 were built by the end of the war.

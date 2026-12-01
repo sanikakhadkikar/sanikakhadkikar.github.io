@@ -31,8 +31,6 @@ The story is the other thing that made it stick. You play as Link, a boy trying 
 
 That ending caused a 13-year argument. Every Zelda game is set in some version of Hyrule, and fans could never agree on how they fit together. If Link went back in time, what happened to the future he left behind? Nintendo finally answered in 2011, in a book called *Hyrule Historia*. Ocarina of Time [splits the series into three timelines](https://zeldawiki.wiki/wiki/Zelda_Timeline), one where Link returns to his childhood, one where the adult world he left carries on without him, and a third where Link loses to Ganondorf. Every Zelda game since sits on one of those three branches. So a single ending on a 1998 cartridge decides where the rest of the series happens.
 
-{{< bigquote >}}If Link went back in time, what happened to the future he left behind?{{< /bigquote >}}
-
 ## Why remake this one?
 
 For the series' 40th anniversary, Nintendo could have remade anything, including the very first *Legend of Zelda* from 1986. Instead it picked Ocarina of Time, the first 3D Zelda and the game that defined what 3D Zelda would be. According to reporting on the remake, producer Eiji Aonuma chose it partly because [many of the current staff had limited familiarity with the older games](https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Ocarina_of_Time_%282026_video_game%29), which I love. Remaking the classic is also a way of teaching it to a new team.
