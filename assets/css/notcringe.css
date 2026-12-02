@@ -516,3 +516,8 @@ html:has(.nc-paper) footer a { text-decoration: underline !important; }
 .nc-paper .nc-evo em { grid-column: 3 / -1; justify-self: start; font: 400 13.5px/1.35 "Source Serif 4", Georgia, serif !important; font-style: italic !important; color: #3d3346; margin-top: 4px; }
 .nc-chic .nc-headline { max-width: 100%; overflow-wrap: anywhere; }
 .nc-chic .nc-spread, .nc-chic .nc-spread-tx, .nc-chic .nc-headline, .nc-chic .nc-headline span { min-width: 0; max-width: 100%; }
+/* bulleted and numbered lists inside articles */
+.nc-paper .nc-body ul { list-style: disc !important; padding-left: 1.4em !important; margin: 0 0 1.2em !important; }
+.nc-paper .nc-body ol { list-style: decimal !important; padding-left: 1.4em !important; margin: 0 0 1.2em !important; }
+.nc-paper .nc-body li { display: list-item !important; margin: .35em 0 !important; }
+.nc-paper .nc-body ul li::marker { color: var(--c, #e4572e); }
