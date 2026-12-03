@@ -9,9 +9,11 @@ on:
     branches: ["main"]
   # Allows you to run this workflow manually from the Actions tab on GitHub.
   workflow_dispatch:
-  # Rebuild every day just after midnight US Eastern, so posts dated in the future go live on their date
+  # Rebuild every day at 7:00 AM US Eastern, so the day's post goes live
+  # (11:00 UTC is 7 AM in summer time, 12:00 UTC is 7 AM in winter time)
   schedule:
-    - cron: '15 5 * * *'
+    - cron: '0 11 * * *'
+    - cron: '0 12 * * *'
 
 # Provide permission to clone the repo and deploy it to GitHub Pages
 permissions:
