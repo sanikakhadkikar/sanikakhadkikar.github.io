@@ -1,0 +1,6 @@
+{{/* Caricature of a Nerd pages use the caricature logo as their tab icon. Comes after the site icon, so browsers pick this one. */}}
+{{ if eq .Section "caricature" }}
+<link rel="icon" type="image/svg+xml" href="{{ "media/caricature/logo.svg" | relURL }}">
+<link rel="icon" type="image/png" sizes="64x64" href="{{ "media/caricature/logo-64.png" | relURL }}">
+<link rel="apple-touch-icon" sizes="180x180" href="{{ "media/caricature/logo-180.png" | relURL }}">
+{{ end }}

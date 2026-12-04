@@ -1,0 +1,22 @@
+{{/* Small weekly email signup that sits under the heading of the writer's note on the homepage. Same Buttondown list as cn-subscribe. */}}
+<div class="cn-mini">
+  <style>
+    .cn-mini { display: grid; gap: 8px; margin-top: 18px; padding-top: 14px; border-top: 1.5px dashed rgba(33,26,46,.3); }
+    .cn-site .cn-mini p.cn-mini-t { margin: 0 !important; font: 800 14px/1.3 'Libre Franklin', Arial, sans-serif !important; color: #211a2e !important; }
+    .cn-site .cn-mini p.cn-mini-s { margin: 0 !important; font-size: 13px !important; line-height: 1.4; color: #6a5f72 !important; }
+    .cn-mini form { display: grid; gap: 8px; margin: 0; }
+    .cn-mini input[type=email] { width: 100%; min-height: 42px; padding: 8px 12px; font: 16px 'Libre Franklin', Arial, sans-serif; color: #211a2e; background: #fff; border: 1.5px solid #211a2e; border-radius: 999px; }
+    .cn-mini input[type=email]:focus-visible { outline: 3px solid #e4572e; outline-offset: 2px; }
+    .cn-mini button { min-height: 42px; padding: 8px 16px; font: 800 14px 'Libre Franklin', Arial, sans-serif; color: #fbf0d8; background: #7b2cbf; border: 0; border-radius: 999px; cursor: pointer; }
+    .cn-mini button:hover, .cn-mini button:focus-visible { background: #211a2e; outline: none; }
+    @media (max-width: 760px) { .cn-mini form { grid-template-columns: minmax(0, 1fr) auto; } }
+  </style>
+  <p class="cn-mini-t">Get the week in your inbox</p>
+  <p class="cn-mini-s">Every Sunday, the week's posts and the best fact from each.</p>
+  <form action="https://buttondown.com/api/emails/embed-subscribe/sanika" method="post" target="_blank">
+    <label for="cn-mini-email" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Email address</label>
+    <input type="email" name="email" id="cn-mini-email" placeholder="you@example.com" autocomplete="email" required>
+    <input type="hidden" value="1" name="embed">
+    <button type="submit">Subscribe</button>
+  </form>
+</div>

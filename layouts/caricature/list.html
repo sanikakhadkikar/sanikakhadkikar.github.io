@@ -42,7 +42,10 @@
    {{ with .Content }}
    <section class="cn-letter">
      <i class="cn-w cn-w3" style="--c2:#7b2cbf"></i>
-     <h2><small>A note from the writer</small>Why this blog exists</h2>
+     <div class="cn-letter-side">
+       <h2><small>A note from the writer</small>Why this blog exists</h2>
+       {{ partial "cn-subscribe-mini" . }}
+     </div>
      <div class="cn-letter-body">{{ . }}<span class="cn-sig">Sanika</span></div>
      <button type="button" class="cn-letter-more" aria-expanded="false">Read the whole note</button>
    </section>
@@ -83,8 +86,6 @@
    {{ if $tidbits }}
    <div class="cn-tid-wrap"><div class="cn-tid-swipe" aria-label="Tidbits">{{ partial "cn-tidbits" (dict "list" $tidbits "offset" 0 "papers" $papers "R" $R "C2" $C2) }}</div></div>
    {{ end }}
-
-   {{ partial "cn-subscribe" . }}
 
    {{ $restCount := sub (len $posts) (len $top) }}
    {{ if gt $restCount 0 }}
