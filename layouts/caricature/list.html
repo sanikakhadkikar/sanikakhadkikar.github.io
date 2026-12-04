@@ -84,6 +84,8 @@
    <div class="cn-tid-wrap"><div class="cn-tid-swipe" aria-label="Tidbits">{{ partial "cn-tidbits" (dict "list" $tidbits "offset" 0 "papers" $papers "R" $R "C2" $C2) }}</div></div>
    {{ end }}
 
+   {{ partial "cn-subscribe" . }}
+
    {{ $restCount := sub (len $posts) (len $top) }}
    {{ if gt $restCount 0 }}
    <section class="cn-arch">

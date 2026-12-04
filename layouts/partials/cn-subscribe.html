@@ -1,0 +1,23 @@
+{{/* Weekly email signup. Subscribers are stored by Buttondown (username "sanika"); readers get a confirmation email from them. */}}
+<section class="cn-sub" aria-labelledby="cn-sub-h">
+  <style>
+    .cn-sub { display: grid; gap: 12px; max-width: 640px; margin: 40px auto 8px; padding: 24px 26px; background: #fffaf0; border: 1.5px solid #211a2e; box-shadow: 6px 6px 0 #ffc93c; color: #211a2e; text-align: left; }
+    .cn-sub h2.cn-sub-h { margin: 0 !important; font: 800 1.6rem/1.1 'Fraunces', 'DM Serif Display', Georgia, serif !important; color: #211a2e !important; }
+    .cn-sub p.cn-sub-p { margin: 0 !important; font-size: 1rem; line-height: 1.5; color: #211a2e !important; }
+    .cn-sub form { display: flex; flex-wrap: wrap; gap: 10px; margin: 0; }
+    .cn-sub input[type=email] { flex: 1 1 220px; min-width: 0; min-height: 46px; padding: 10px 14px; font: 16px 'Libre Franklin', Arial, sans-serif; color: #211a2e; background: #fff; border: 1.5px solid #211a2e; border-radius: 999px; }
+    .cn-sub input[type=email]:focus-visible { outline: 3px solid #e4572e; outline-offset: 2px; }
+    .cn-sub button { min-height: 46px; padding: 10px 22px; font: 800 15px 'Libre Franklin', Arial, sans-serif; color: #fbf0d8; background: #211a2e; border: 0; border-radius: 999px; cursor: pointer; }
+    .cn-sub button:hover, .cn-sub button:focus-visible { background: #e4572e; outline: none; }
+    .cn-sub small { font-size: .8rem; color: #6a5f72; }
+  </style>
+  <h2 class="cn-sub-h" id="cn-sub-h">Get the week in your inbox</h2>
+  <p class="cn-sub-p">One email every Sunday with the week's posts and the best fact from each one.</p>
+  <form action="https://buttondown.com/api/emails/embed-subscribe/sanika" method="post" target="_blank">
+    <label for="cn-sub-email" class="visually-hidden" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Email address</label>
+    <input type="email" name="email" id="cn-sub-email" placeholder="you@example.com" autocomplete="email" required>
+    <input type="hidden" value="1" name="embed">
+    <button type="submit">Subscribe</button>
+  </form>
+  <small>You will get an email to confirm. Unsubscribe any time.</small>
+</section>

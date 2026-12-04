@@ -4,6 +4,10 @@
 # source: small label above it (where you heard it)
 # paper:  optional, one of yellow, card, receipt, pink, kraft (cycles if left out)
 
+- text: "During the Vietnam War, West Bengal renamed the Kolkata street with the US consulate on it Ho Chi Minh Sarani, after the North Vietnamese leader America was fighting. The consulate's address still says it."
+  paper: yellow
+- text: "Bisleri, India's most famous bottled water, is named after Felice Bisleri, an Italian chemist who got famous for an alcoholic tonic with quinine and iron, sold for malaria and iron deficiency."
+  paper: pink
 - text: "India's coastline got about 3,600 km longer in 2025. Nothing moved, it was just measured again with all the islands counted, going from 7,517 km to 11,099 km."
   paper: card
 - text: "The Mission: Impossible theme goes dash dash dot dot, which is MI in Morse code. Nobody knows for sure if the composer meant it."

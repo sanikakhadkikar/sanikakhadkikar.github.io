@@ -9,11 +9,11 @@ on:
     branches: ["main"]
   # Allows you to run this workflow manually from the Actions tab on GitHub.
   workflow_dispatch:
-  # Rebuild every day at 7:00 AM US Eastern, so the day's post goes live
-  # (11:00 UTC is 7 AM in summer time, 12:00 UTC is 7 AM in winter time)
+  # Rebuild every morning so the day's post goes live around 7 AM US Eastern.
+  # GitHub often delays or skips runs at the top of the hour, so run at odd
+  # minutes several times between 7 and 9 AM Eastern (11:00-14:00 UTC).
   schedule:
-    - cron: '0 11 * * *'
-    - cron: '0 12 * * *'
+    - cron: '7,27,47 11-13 * * *'
 
 # Provide permission to clone the repo and deploy it to GitHub Pages
 permissions:
