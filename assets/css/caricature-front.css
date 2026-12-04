@@ -68,6 +68,11 @@ html:has(.cn-site) footer a { text-decoration: underline !important; }
 
 /* ---------- masthead ---------- */
 .cn-mast { text-align: center; }
+.cn-mast-row { display: flex; align-items: center; justify-content: center; container-type: inline-size; --lg: clamp(50px, 12cqw, 120px); --gp: clamp(10px, 2.5cqw, 26px); }
+.cn-logo { flex: none; display: block; width: var(--lg); margin-right: var(--gp); aspect-ratio: 1; border-radius: 50%; border: 2.5px solid var(--ink); box-shadow: 5px 5px 0 var(--sun); transform: rotate(-4deg); overflow: hidden; background: #fffaf0; transition: transform .2s; }
+.cn-logo img { display: block; width: 100%; height: 100%; }
+.cn-logo:hover { transform: rotate(3deg) scale(1.04); }
+.cn-mast-row h1 { min-width: 0; }
 .cn-site .cn-mast h1 { font: 900 italic clamp(2.6rem, 8vw, 5.8rem)/1.02 var(--head) !important; padding-bottom: .08em !important; letter-spacing: -.03em; text-wrap: balance; }
 .cn-mast h1 em { color: var(--coral); font-style: italic !important; }
 .cn-dl {
@@ -310,3 +315,6 @@ a:hover .cn-go i, a:focus-visible .cn-go i { transform: translateX(5px); }
   .cn-tid-wrap { background: #2d6b4f; background-image: linear-gradient(rgba(255,255,255,.08) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.08) 1px, transparent 1px); background-size: 28px 28px; }
   .cn-tid-wrap .cn-tid-swipe { background: none; }
 }
+
+/* title beside the logo stays on one line, sized to the space left next to the logo */
+.cn-site .cn-mast .cn-mast-row h1 { font-size: min(5.2rem, calc((100cqw - var(--lg) - var(--gp) - 8px) / 9.4)) !important; white-space: nowrap !important; text-wrap: nowrap !important; font-variation-settings: "opsz" 144; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }

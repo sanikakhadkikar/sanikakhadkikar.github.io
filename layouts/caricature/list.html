@@ -30,7 +30,10 @@
   <div class="cn-paper">
 
    <div class="cn-mast">
-     <h1><a class="cn-home" href="{{ "/caricature/" | relURL }}">Caricature of a <em>Nerd</em></a></h1>
+     <div class="cn-mast-row">
+       <a class="cn-logo" href="{{ "/caricature/" | relURL }}" aria-hidden="true" tabindex="-1"><img src="{{ "media/caricature/logo.svg" | relURL }}" alt="" width="120" height="120"></a>
+       <h1><a class="cn-home" href="{{ "/caricature/" | relURL }}">Caricature of a <em>Nerd</em></a></h1>
+     </div>
      <div class="cn-dl">
        <span><a class="cn-home" href="{{ "/caricature/" | relURL }}">Vol. I · No. {{ len $posts }}</a></span>
        {{ $fields := slice }}{{ range $posts }}{{ range (.Params.tags | default slice) }}{{ $fields = $fields | append (. | lower) }}{{ end }}{{ end }}
@@ -152,6 +155,21 @@
  {{ end }}
 </div>
 
+<script>
+/* keep "Caricature of a Nerd" on one line beside the logo: shrink it until it fits */
+(function () {
+  function fit() {
+    var h = document.querySelector('.cn-mast-row h1'); if (!h) return;
+    var a = h.querySelector('a'), row = h.parentElement, logo = row.querySelector('.cn-logo');
+    h.style.removeProperty('font-size');
+    var room = (row.clientWidth - logo.offsetWidth - parseFloat(getComputedStyle(logo).marginRight)) * 0.93;
+    var size = parseFloat(getComputedStyle(h).fontSize), guard = 60;
+    while (a.getBoundingClientRect().width > room && size > 14 && guard--) { size *= 0.96; h.style.setProperty('font-size', size + 'px', 'important'); }
+  }
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit); else window.addEventListener('load', fit);
+  window.addEventListener('resize', fit);
+})();
+</script>
 <script>
 (function () {
   var site = document.querySelector('.cn-site'); if (!site) return;
