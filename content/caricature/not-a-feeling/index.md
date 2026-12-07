@@ -45,21 +45,25 @@ The maps do have a catch. They depend on people reporting what they feel, so the
 
 ## Step 3. Put it in a category
 
-This is where I always get stuck, because my answer comes out as either happy or sad. Psychologists like Lisa Feldman Barrett think every feeling has two basic questions underneath it. Does it feel good or bad? Is my energy high or low? Happy and sad only answer the first one. Adding the second gives four corners instead of two. Bad and high is panicked or angry, bad and low is sad or hopeless, good and high is excited, and good and low is content.
+{{< photo float="right" src="circumplex.png" alt="A colour wheel split into four quadrants by two arrows. The horizontal arrow runs from unpleasant to pleasant and the vertical arrow from low to high energy. Tense and angry sit at the top left, excited and happy at the top right, sad and depressed at the bottom left, and content and calm at the bottom right." caption="The two questions as a map. Left to right is bad to good, bottom to top is low to high energy." credit="mrAnmol, CC BY-SA 4.0, via Wikimedia Commons" credit_url="https://commons.wikimedia.org/wiki/File:Circumplex_model_of_emotion.svg" >}}
+
+This is where I always get stuck, because my answer comes out as either happy or sad. Psychologists like Lisa Feldman Barrett think every feeling has two basic questions underneath it. Does it feel good or bad? Is my energy high or low? Happy and sad only answer the first one. Adding the second gives four quadrants instead of two. Bad and high is panicked or angry, bad and low is sad or hopeless, good and high is excited, and good and low is content.
 
 Is it the same for everyone? Not entirely. The body maps looked similar in Finland, Sweden and Taiwan, but when Barrett's team asked the Himba people of Namibia to sort photos of faces however they liked, they [did not sort them](https://news.northeastern.edu/2014/03/05/barrett-gendron) the way Americans did. On the Pacific island of Ifaluk, there is even a single emotion, [*fago*](https://press.uchicago.edu/ucp/books/book/chicago/U/bo5953294.html), that means compassion, love and sadness at once. The body part seems shared, but the categories are partly learned.
 
 ## Step 4. Check that it is actually yours
 
-Other people's feelings leak into ours. In 2014, Facebook quietly changed the news feeds of 689,003 users for a week, and people shown fewer positive posts went on to write [fewer positive posts](https://pmc.ncbi.nlm.nih.gov/articles/PMC4066473) themselves. That is what my therapist means by "you are thinking and feeling for him". Sometimes what I call my feeling is really me soaking up someone else's, so it is worth asking whether it came from me or from the room.
+Other people's feelings leak into ours more than we think. In 2014, Facebook quietly changed the news feeds of 689,003 users for a week. People who were shown fewer positive posts went on to write [fewer positive posts](https://pmc.ncbi.nlm.nih.gov/articles/PMC4066473) themselves, and people shown fewer negative posts wrote fewer negative ones. Nobody told them, and the effect was small, but their moods shifted because of what other people were feeling.
+
+That is what my therapist means by "you are thinking and feeling for him". It made me wonder whether any feeling is truly my own, since even the words I sort them with were taught to me by other people. Maybe none of them are completely mine. What makes a feeling mine, I think, is that I am the one feeling it, and the one who decides what to do with it.
 
 ## Step 5. Name it
 
 This is the hardest part, and it is where my quiz comes in. "I feel like I have a lot of resentment towards him" is a thought. Validated and misunderstood are about what other people did or think, which the psychologist Marshall Rosenberg called [faux feelings](https://nonviolentcommunication.com/email/20210901/NonFeelingsHandout.pdf). Tired is a body state, and patient is a way of behaving. None of them say what I am actually feeling.
 
-"I feel hurt" confused me the most, because it sounds like a feeling, and it is one, on Rosenberg's own [list](https://www.nonviolentcommunication.com/wp-content/uploads/2020/07/Feelings-vs-Evaluations.pdf). It is "I feel hurt by him" that slips, because the "by him" brings the other person back in. The [Feeling Wheel](https://health.clevelandclinic.org/feelings-wheel) helps here. Start in the middle with one of six core feelings, sad, mad, scared, joyful, powerful or peaceful, and move outwards until a word fits.
+Even real feeling words can slip. "I feel hurt" is on Rosenberg's own [list](https://www.nonviolentcommunication.com/wp-content/uploads/2020/07/Feelings-vs-Evaluations.pdf) of feelings (this is VERY helpful), but "I feel hurt by him" brings the other person back in. The map from Step 3 helps here. Start in the quadrant you landed in, and move outwards until a word fits.
 
-The name itself does something. In 2007, a lab at UCLA scanned people's brains while they looked at upsetting photos, and when they [put a name to the feeling](https://pubmed.ncbi.nlm.nih.gov/17576282/), activity in the amygdala, the brain's alarm, dropped. So every "that's not a feeling" from my therapist is really her teaching me a new word.
+The name itself does something. In 2007, a lab at UCLA scanned people's brains while they looked at upsetting photos, and when they [put a name to the feeling](https://pubmed.ncbi.nlm.nih.gov/17576282/), activity in the amygdala, the brain's alarm, dropped. So every "that's not a feeling" from my therapist is really her teaching me to pinpoint my core feeling.
 
 ## So, how am I feeling?
 
