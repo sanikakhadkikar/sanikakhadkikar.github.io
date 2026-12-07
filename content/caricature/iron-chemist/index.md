@@ -2,7 +2,7 @@
 draft: false
 title: "The Iron Chemist"
 title_parts: ["The Iron", "Chemist"]
-date: 2026-12-08T07:00:00-05:00
+date: 2026-12-07T01:27:58-05:00
 summary: "Before she was the Iron Lady, Margaret Thatcher was a research chemist, and it showed when the ozone layer started to disappear."
 cover_credit: "Marion S. Trikosko, public domain, via Wikimedia Commons"
 cover_credit_url: "https://commons.wikimedia.org/wiki/File:Thatcher-loc.jpg"
