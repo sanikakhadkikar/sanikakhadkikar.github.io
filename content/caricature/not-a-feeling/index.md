@@ -67,4 +67,8 @@ The name itself does something. In 2007, a lab at UCLA scanned people's brains w
 
 ## So, how am I feeling?
 
-I still don't have a clean definition, but I have five steps. The next time someone asks me "How are you feeling?", I am going to try them before I answer. Today, writing this, I think I feel curious, a little relieved, and slightly embarrassed that it took me this long. None of them are about anyone else.
+I have a habit of saying I will start from tomorrow, so why not try it today? I turned this whole post into a [half-page guide](/media/caricature/finding-the-feeling.pdf) for myself, with the full list of not-feelings and the wheel at the back. So, how am I feeling? Well, I have sat on this feeling all weekend, so it is not a first rush. My chest is heavy and my energy is extremely low. My first word for it was unheard, but that one includes the person who is not hearing me, so it is not quite mine. Underneath it, I am just sad.
+
+I don't think feelings need resolutions. Acknowledging them and learning to live with them is the important part. Sad and happy are like yin and yang in life, and if I wasn't sad right now, I wouldn't appreciate being happy tomorrow. So for now, I will breathe, four seconds in and eight seconds out, and go do my favourite thing.
+
+If you want to try it too, the [guide](/media/caricature/finding-the-feeling.pdf) is free to download, print and use.
