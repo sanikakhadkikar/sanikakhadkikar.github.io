@@ -435,8 +435,8 @@ html:has(.nc-paper) footer a { text-decoration: underline !important; }
 .nc-chic--spread .nc-back { text-align: left !important; margin-bottom: auto; }
 .nc-chic .nc-spread-img { position: relative; margin: 0 !important; overflow: hidden; }
 .nc-chic .nc-spread-img img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
-.nc-chic .nc-spread-img--contain { background: #111; }
-.nc-chic .nc-spread-img--contain img { object-fit: contain; }
+.nc-chic .nc-spread-img--contain { align-self: center; aspect-ratio: auto !important; }
+.nc-chic .nc-spread-img--contain img { position: static; height: auto; }
 .nc-chic .nc-spread-img figcaption, .nc-chic .nc-spread-img figcaption a { position: absolute; left: 0; right: 0; bottom: 0; top: auto; width: auto; padding: 40px 18px 12px; background: linear-gradient(180deg, transparent, rgba(0,0,0,.55)); text-align: right; font: 600 10.5px/1.45 'Jost', sans-serif !important; letter-spacing: .06em; color: #fff !important; text-shadow: 0 1px 6px rgba(0,0,0,.6); text-decoration: none !important; }
 /* headline: heavy Didone for the big word so every stroke is visible */
 .nc-chic .nc-headline { font-family: 'Abril Fatface', 'DM Serif Display', Georgia, serif !important; font-weight: 400 !important; }
