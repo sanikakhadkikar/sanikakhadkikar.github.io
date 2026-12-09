@@ -4,8 +4,8 @@ title: "Half an Internet"
 title_parts: ["Half an", "Internet"]
 date: 2026-12-09T06:50:00-05:00
 summary: "Why only half my apps worked today, and why the internet still runs on addresses that ran out in 2011."
-cover_credit: "Vint Cerf by Veni Markovski, CC BY 3.0, via Wikimedia Commons"
-cover_credit_url: "https://commons.wikimedia.org/wiki/File:Vint_Cerf_-_2010.jpg"
+cover_credit: "Flex Tape meme, via imgflip"
+cover_fit: "contain"
 math: false
 tags:
   - technology

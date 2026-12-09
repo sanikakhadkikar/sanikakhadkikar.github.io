@@ -3,8 +3,9 @@
 {{ $img := $p.Resources.GetMatch "cover.*" }}
 {{ if not $img }}{{ range $p.Resources.ByType "image" }}{{ if and (not $img) (ne .MediaType.SubType "svg") }}{{ $img = . }}{{ end }}{{ end }}{{ end }}
 {{ if $img }}
- {{ $f := $img.Fill (printf "%s Center q78 jpg" .size) }}
- <img src="{{ $f.RelPermalink }}" width="{{ $f.Width }}" height="{{ $f.Height }}" alt="" loading="lazy" decoding="async">
+ {{ $contain := eq $p.Params.cover_fit "contain" }}
+ {{ $f := "" }}{{ if $contain }}{{ $f = $img.Resize (printf "%sx q78 jpg" (index (split .size "x") 0)) }}{{ else }}{{ $f = $img.Fill (printf "%s Center q78 jpg" .size) }}{{ end }}
+ <img src="{{ $f.RelPermalink }}" width="{{ $f.Width }}" height="{{ $f.Height }}" alt="" loading="lazy" decoding="async"{{ if $contain }} style="aspect-ratio:auto;object-fit:contain"{{ end }}>
 {{ else }}
  <span class="cn-noimg">{{ $p.Title }}</span>
 {{ end }}

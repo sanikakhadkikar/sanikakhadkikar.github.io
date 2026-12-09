@@ -30,8 +30,9 @@
       <div class="nc-byline">#{{ $n }} · By Sanika Khadkikar · {{ .Date.Format "January 2, 2006" }} · {{ .ReadingTime }} min read</div>
     </div>
     {{ with $cover }}
-    {{ $img := .Fill "1000x1300 Center q82 jpg" }}
-    <figure class="nc-spread-img"><img src="{{ $img.RelPermalink }}" alt="">
+    {{ $contain := eq $.Params.cover_fit "contain" }}
+    {{ $img := "" }}{{ if $contain }}{{ $img = .Resize "1000x q82 jpg" }}{{ else }}{{ $img = .Fill "1000x1300 Center q82 jpg" }}{{ end }}
+    <figure class="nc-spread-img{{ if $contain }} nc-spread-img--contain{{ end }}"><img src="{{ $img.RelPermalink }}" alt="">
       {{ with $.Params.cover_credit }}<figcaption>{{ if $.Params.cover_credit_url }}<a href="{{ $.Params.cover_credit_url }}">{{ . }}</a>{{ else }}{{ . }}{{ end }}</figcaption>{{ end }}
     </figure>
     {{ end }}
