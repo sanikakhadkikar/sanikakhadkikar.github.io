@@ -139,7 +139,7 @@
    {{ end }}{{ end }}
    {{ if $qs }}
    <section class="cn-quiz" aria-label="Pop quiz">
-     <h2><b>Pop quiz</b> <span>{{ len $qs }} questions from the archive, for when you are bored</span></h2>
+     <h2><b>Pop quiz</b> <span>for when you are bored</span></h2>
      <div class="cn-qz-card">
        <div class="cn-qz-top"><span class="cn-qz-n"></span><span class="cn-qz-score"></span></div>
        <p class="cn-qz-q"></p>
@@ -327,11 +327,14 @@
   var qz = site.querySelector('.cn-quiz');
   if (qz) {
     var Q = JSON.parse(qz.querySelector('.cn-qz-data').textContent), order = [], at = -1, right = 0, done = 0;
+    /* one shuffled order per browsing session, so a refresh carries on instead of repeating */
+    try { var st = JSON.parse(sessionStorage.getItem('cn-quiz') || 'null'); if (st && st.n === Q.length) { order = st.order; at = st.at - 1; right = st.right; done = st.done; } } catch (e) {}
+    function save() { try { sessionStorage.setItem('cn-quiz', JSON.stringify({ n: Q.length, order: order, at: at, right: right, done: done })); } catch (e) {} }
     var el = function (c) { return qz.querySelector(c); };
     function shuffle(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
     function next() {
       if (!order.length || at >= order.length - 1) { order = shuffle(Q.map(function (_, i) { return i; })); at = -1; }
-      var q = Q[order[++at]];
+      var q = Q[order[++at]]; save();
       el('.cn-qz-n').textContent = 'Question ' + (done + 1);
       el('.cn-qz-score').textContent = done ? right + ' / ' + done + ' right' : '';
       el('.cn-qz-q').textContent = q.q;
@@ -348,6 +351,7 @@
           el('.cn-qz-src').href = q.u; el('.cn-qz-src').innerHTML = 'From ' + q.t.replace(/</g, '&lt;') + ' <i>→</i>';
           el('.cn-qz-fb').hidden = false; el('.cn-qz-next').hidden = false;
           el('.cn-qz-score').textContent = right + ' / ' + done + ' right';
+          at++; save(); at--;
         });
         box.appendChild(b);
       });
