@@ -125,7 +125,31 @@
       {{ end }}
      {{ end }}
      </div>
+     <nav class="cn-pager" aria-label="Earlier editions pages" hidden></nav>
    </section>
+   {{ end }}
+
+   {{ with resources.Get "data/quiz.csv" }}
+   {{ $rows := . | transform.Unmarshal }}
+   {{ $qs := slice }}
+   {{ range $k, $r := $rows }}{{ if and (gt $k 0) (eq (len $r) 7) }}
+    {{ with site.GetPage (printf "/caricature/%s" (index $r 6)) }}
+     {{ $qs = $qs | append (dict "q" (index $r 0) "a" (index $r 1) "w" (slice (index $r 2) (index $r 3) (index $r 4)) "e" (index $r 5) "u" .RelPermalink "t" .Title) }}
+    {{ end }}
+   {{ end }}{{ end }}
+   {{ if $qs }}
+   <section class="cn-quiz" aria-label="Pop quiz">
+     <h2><b>Pop quiz</b> <span>{{ len $qs }} questions from the archive, for when you are bored</span></h2>
+     <div class="cn-qz-card">
+       <div class="cn-qz-top"><span class="cn-qz-n"></span><span class="cn-qz-score"></span></div>
+       <p class="cn-qz-q"></p>
+       <div class="cn-qz-opts"></div>
+       <div class="cn-qz-fb" hidden><p class="cn-qz-res"></p><p class="cn-qz-ex"></p><a class="cn-qz-src" href="#">Read the post <i>→</i></a></div>
+       <button type="button" class="cn-qz-next" hidden>Next question</button>
+     </div>
+     <script type="application/json" class="cn-qz-data">{{ $qs | jsonify | safeJS }}</script>
+   </section>
+   {{ end }}
    {{ end }}
 
    <div class="cn-end">■ ■ ■</div>
@@ -206,6 +230,38 @@
     window.scrollTo({ top: 0, behavior: 'smooth' });
   });
   window.addEventListener('hashchange', apply); apply();
+  /* earlier editions: 10 posts per page; a tag filter still shows every match */
+  var pager = site.querySelector('.cn-pager'), per = 10;
+  if (pager) {
+    var items = site.querySelectorAll('.cn-rows > *'), pageOf = [], count = 0;
+    items.forEach(function (el) {
+      if (el.classList.contains('cn-row--top')) { pageOf.push(-1); return; }
+      if (el.classList.contains('cn-row')) { pageOf.push(Math.floor(count / per)); count++; }
+      else pageOf.push(Math.max(0, Math.floor((count - 1) / per)));
+    });
+    var pages = Math.ceil(count / per);
+    function go(n, scroll) {
+      n = Math.min(Math.max(n, 0), pages - 1);
+      items.forEach(function (el, i) { el.classList.toggle('cn-pg-off', pageOf[i] !== -1 && pageOf[i] !== n); });
+      var h = '';
+      h += '<button type="button" data-pg="' + (n - 1) + '"' + (n === 0 ? ' disabled' : '') + '>← Newer</button>';
+      for (var k = 0; k < pages; k++) h += '<button type="button" data-pg="' + k + '"' + (k === n ? ' class="is-on" aria-current="page"' : '') + '>' + (k + 1) + '</button>';
+      h += '<button type="button" data-pg="' + (n + 1) + '"' + (n === pages - 1 ? ' disabled' : '') + '>Older →</button>';
+      pager.innerHTML = h;
+      var u = new URL(location.href);
+      if (n) u.searchParams.set('page', n + 1); else u.searchParams.delete('page');
+      history.replaceState(null, '', u.pathname + u.search + u.hash);
+      if (scroll && arch) arch.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+    if (pages > 1) {
+      pager.hidden = false;
+      pager.addEventListener('click', function (e) {
+        var b = e.target.closest('button[data-pg]'); if (!b || b.disabled) return;
+        go(parseInt(b.getAttribute('data-pg'), 10), true);
+      });
+      go((parseInt(new URL(location.href).searchParams.get('page'), 10) || 1) - 1, false);
+    }
+  }
   /* phones: the spotlight row slides on its own like a banner, with dots underneath */
   var secs = site.querySelector('.cn-secs');
   if (secs && window.matchMedia('(max-width: 640px)').matches) {
@@ -266,6 +322,39 @@
         if (!tpaused && !document.hidden && r.bottom > 0 && r.top < window.innerHeight) tshow(ti + 1);
       }, 3500);
     }
+  }
+  /* pop quiz: random order, no repeats until every question has been asked */
+  var qz = site.querySelector('.cn-quiz');
+  if (qz) {
+    var Q = JSON.parse(qz.querySelector('.cn-qz-data').textContent), order = [], at = -1, right = 0, done = 0;
+    var el = function (c) { return qz.querySelector(c); };
+    function shuffle(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+    function next() {
+      if (!order.length || at >= order.length - 1) { order = shuffle(Q.map(function (_, i) { return i; })); at = -1; }
+      var q = Q[order[++at]];
+      el('.cn-qz-n').textContent = 'Question ' + (done + 1);
+      el('.cn-qz-score').textContent = done ? right + ' / ' + done + ' right' : '';
+      el('.cn-qz-q').textContent = q.q;
+      var box = el('.cn-qz-opts'); box.innerHTML = '';
+      shuffle([q.a].concat(q.w)).forEach(function (o) {
+        var b = document.createElement('button'); b.type = 'button'; b.textContent = o;
+        b.addEventListener('click', function () {
+          var ok = o === q.a; done++; if (ok) right++;
+          box.querySelectorAll('button').forEach(function (x) { x.disabled = true; if (x.textContent === q.a) x.classList.add('is-right'); });
+          if (!ok) b.classList.add('is-wrong');
+          el('.cn-qz-res').textContent = ok ? 'Correct!' : 'Not quite. It was ' + q.a + '.';
+          el('.cn-qz-res').className = 'cn-qz-res ' + (ok ? 'is-right' : 'is-wrong');
+          el('.cn-qz-ex').textContent = q.e;
+          el('.cn-qz-src').href = q.u; el('.cn-qz-src').innerHTML = 'From ' + q.t.replace(/</g, '&lt;') + ' <i>→</i>';
+          el('.cn-qz-fb').hidden = false; el('.cn-qz-next').hidden = false;
+          el('.cn-qz-score').textContent = right + ' / ' + done + ' right';
+        });
+        box.appendChild(b);
+      });
+      el('.cn-qz-fb').hidden = true; el('.cn-qz-next').hidden = true;
+    }
+    el('.cn-qz-next').addEventListener('click', next);
+    next();
   }
   var more = site.querySelector('.cn-letter-more');
   if (more) more.addEventListener('click', function () {
