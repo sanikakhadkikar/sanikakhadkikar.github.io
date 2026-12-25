@@ -99,14 +99,12 @@
      {{ $j := 0 }}
      {{ range $all }}
       {{ if .Params.notice }}
-       {{ if lt .Date (index $top (sub (len $top) 1)).Date }}
        <div class="cn-away">
          <svg class="cn-path" viewBox="0 0 900 120" preserveAspectRatio="none" aria-hidden="true"><path d="M10 100 C200 10 420 130 640 50 S820 30 840 56" fill="none" stroke="#e4572e" stroke-width="3" stroke-dasharray="10 10" stroke-linecap="round" vector-effect="non-scaling-stroke"/><circle cx="10" cy="100" r="6" fill="#2f9e8f"/></svg>
          <svg class="cn-plane" viewBox="0 0 100 100" aria-hidden="true"><g fill="#211a2e"><path d="M8 46 h62 q16 0 24 4 q-8 4 -24 4 h-62z"/><path d="M44 46 L28 14 h11 L64 46z"/><path d="M44 54 L28 86 h11 L64 54z"/><path d="M12 46 L4 30 h7 L24 46z"/><path d="M12 54 L4 70 h7 L24 54z"/></g></svg>
          <span class="cn-aw-t">{{ .Params.notice_short | default .Title }}</span>
          {{ with .Params.notice_sub }}<span class="cn-aw-s">{{ . }}</span>{{ end }}
        </div>
-       {{ end }}
       {{ else }}
        {{ $tag := index (.Params.tags | default (slice "other")) 0 | lower }}
        {{ $c := index $C $tag | default "#5a5a72" }}
