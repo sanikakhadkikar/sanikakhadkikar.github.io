@@ -2,7 +2,7 @@
 draft: false
 title: "Life Iko Order"
 title_parts: ["Life Iko", "Order"]
-date: 2026-12-12T06:50:00-05:00
+date: 2026-12-24T06:50:00-05:00
 summary: "Why some of Kenya's boldest art is on its minibuses and not on its walls."
 cover_credit: "Photo by Sanika Khadkikar, Mombasa, December 2026"
 math: false
@@ -20,7 +20,7 @@ Some of these lines are deep and some are extremely unserious. In most cities I 
 
 Matatus started out illegal. In the 1950s, Nairobi's laws allowed only one company, the Kenya Bus Service, to run public transport, and nobody else could carry paying passengers. People with old vans did it anyway, [working as pirate taxis](https://www.lse.ac.uk/media-and-communications/assets/documents/research/msc-dissertations/2023/Mutulu.pdf) and charging less than the bus. The fare was three ten-cent coins, and the name is usually traced to that, since *tatu* means three in Swahili.
 
-Kenya became independent on 12 December 1963, 63 years ago today. The colonial limits on where Africans could live and travel were lifted around then, many people moved to the cities for work, and there were not enough buses for them. Matatus filled the gap. They were [made legal in 1973](https://en.wikipedia.org/wiki/Matatu), but the government only began licensing and inspecting them in 1984. For years, this was a huge transport system made up of thousands of small owners, with very few rules about what a van should look like.
+Kenya became independent on 12 December 1963. The colonial limits on where Africans could live and travel were lifted around then, many people moved to the cities for work, and there were not enough buses for them. Matatus filled the gap. They were [made legal in 1973](https://en.wikipedia.org/wiki/Matatu), but the government only began licensing and inspecting them in 1984. For years, this was a huge transport system made up of thousands of small owners, with very few rules about what a van should look like.
 
 ## Why the van?
 
@@ -42,7 +42,7 @@ Pretty much anything. The portraits are mostly musicians, athletes and film star
 
 Others only sound random until you know the history. Wango photographed a matatu with "Man eat man society" written on it. The phrase goes back to the 1970s, when Kenya was capitalist and its neighbour Tanzania was socialist, and Tanzanians used it to mock Kenya as a place where everyone looks out only for themselves. Kenyans have since picked up the insult and use it on themselves, to complain about the gap between the rich and the poor. That is a lot of history for the side of a van.
 
-Not everyone enjoys all of it. One 60-year-old passenger told The Star that the graffiti [threatens to cross the boundary of civility](https://www.the-star.co.ke/news/2025-07-16-moving-canvases-how-matatu-graffiti-became-kenyan-cultural-icon), and a study at the London School of Economics found that many of the images of women are there mainly for men to look at.
+Not all of it is charming, though. The matatu business is mostly run by men, and it shows in the way women are painted. A [master's dissertation](https://www.lse.ac.uk/media-and-communications/assets/documents/research/msc-dissertations/2023/Mutulu.pdf) at the London School of Economics looked closely at seven matatu paintings in Nairobi and found that the women were often drawn mainly for men to look at, while the men were drawn as rich, tough and powerful.
 
 ## The flashiest van in Kenya
 

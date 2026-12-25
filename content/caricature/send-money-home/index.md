@@ -2,7 +2,7 @@
 draft: false
 title: "Send Money Home"
 title_parts: ["Send Money", "Home"]
-date: 2026-12-10T06:50:00-05:00
+date: 2026-12-23T06:50:00-05:00
 summary: "The Khadkikars land in Mombasa, and I find out why Kenya does everything on the phone."
 cover_credit: "Fiona Graham, CC BY-SA 2.0, via Wikimedia Commons"
 cover_credit_url: "https://commons.wikimedia.org/wiki/File:M-PESA_mobile_money_and_Equity_agent,_Nairobi,_Kenya.jpg"
